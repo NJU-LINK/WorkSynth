@@ -5,7 +5,7 @@
 <meta property="og:url" content="https://nju-link.github.io/WorkSynth/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="EvoWork — Executable Workplaces for Generalist Agents">
-<meta property="og:description" content="Explore six stages and two feedback loops that turn real workflows into tests of human–AI collaboration.">
+<meta property="og:description" content="Explore eight stages and four feedback loops that turn real workflows into tests of human–AI collaboration.">
 <meta property="og:image" content="https://nju-link.github.io/WorkSynth/assets/preview.jpg">
 <meta property="og:image:alt" content="The EvoWork research website at dusk.">
 <meta name="twitter:card" content="summary_large_image">
@@ -897,6 +897,23 @@ html:has(#premiere[open]){overflow:hidden}
  #premiere .subtitles .icon{display:none}
 }
 
+
+/* The primary film has eight operations and four independently selectable returns. */
+#full-process{display:inline-flex;gap:9px;align-items:center;color:var(--copy);font:inherit}
+#full-process .icon{width:17px;height:17px;color:var(--brand)}
+#full-process:hover{color:var(--brand)}
+#premiere #short-hot button{min-width:0;min-height:0;padding:0}
+#short-hot button span{pointer-events:none}
+@media(max-width:710px){
+ #short-hot button span{font-size:9px;padding:4px;gap:1px}
+ #short-hot button span .icon{display:none}
+}
+@media(orientation:portrait) and (max-width:360px){
+ #short-captions:lang(en){font-size:12px;padding-inline:1.7%}
+}
+@media(orientation:landscape) and (max-height:640px){
+ #short-captions:lang(en){font-size:clamp(9px,1.8vw,12px);line-height:1.14;padding-inline:1%}
+}
 </style>
 <link rel="preload" href="assets/sky-06e91fd9c628.webp" as="image">
 <link rel="preload" href="assets/center-8bd0764c7ed1.webp" as="image">
@@ -950,8 +967,8 @@ html:has(#premiere[open]){overflow:hidden}
     <div class="overline"><b></b>NJU-LINK Research <i></i> Nanjing University</div>
     <h1 aria-label="EvoWork"><span class="wordmark">Evo<i>Work</i><svg viewBox="0 0 170 45" aria-hidden="true"><path d="M0 37C27 10 97 52 170 4C115 49 28 21 0 37" fill="currentColor"/></svg></span></h1>
     <p>How can AI work alongside people across professions? EvoWork turns real workflows into simulated workplaces where agents can practice.</p>
-    <div class="actions"><button class="btn primary" id="watch" aria-haspopup="dialog" aria-controls="premiere" disabled><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Watch the pipeline <small>2:00</small></button><a class="btn" href="#workplaces">Try a task <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-    <div class="extras"><button id="walkthrough" aria-controls="cinema" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Walkthrough <span>3:58</span></button><em></em><button id="tour"><svg class="icon" aria-hidden="true"><use href="#i-wave"/></svg> Audio tour <span>1:10</span></button><em></em><a href="#results"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg> View results <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    <div class="actions"><button class="btn primary" id="watch" aria-haspopup="dialog" aria-controls="premiere" disabled><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Watch the pipeline <small>3:36</small></button><a class="btn" href="#workplaces">Try a task <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    <div class="extras"><button id="walkthrough" aria-controls="cinema" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Case study <span>3:58</span></button><em></em><button id="tour"><svg class="icon" aria-hidden="true"><use href="#i-wave"/></svg> Audio tour <span>1:10</span></button><em></em><a href="#results"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg> View results <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
   </div>
 </div>
 <ul class="limit metrics">
@@ -988,9 +1005,9 @@ html:has(#premiere[open]){overflow:hidden}
 
 <section class="chapter" id="pipeline"><div class="limit">
   <div class="overline"><span>02</span><b></b>How it works</div>
-  <h2>Six stages. <i>Two return paths.</i></h2>
-  <p class="lead">Follow one invoice from the first draft to a blind trial. Orange traces what the next task should test. Blue traces which tools the agent can use.</p>
-  <div class="atlas-head"><span>Choose a module to play its chapter</span><button class="play-map" aria-controls="cinema" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Full walkthrough <small>3:58</small></button></div>
+  <h2>One invoice, <i>from plan to diagnosis.</i></h2>
+  <p class="lead">This case follows two of the four feedback loops. The orange path shows how evidence shapes difficulty. The blue path shows how missing tools enter the software library.</p>
+  <div class="atlas-head"><button id="full-process" aria-controls="premiere" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Explore all 8 stages and 4 loops</button><button class="play-map" aria-controls="cinema" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Watch the case <small>3:58</small></button></div>
   <div class="atlas" style="--sprites:url('assets/steps-98c37ef38eaf.webp')">
     <img src="assets/diagram-716d75c90d8c.webp" width="2400" height="1080" loading="lazy" alt="An invoice flows through planning, testing, building, freezing, a blind trial and diagnosis. Diagnoses return to planning through the difficulty pool. Tool gaps return to the input stage through the software pool.">
     <div id="diagram" role="group" aria-label="Explore the architecture by chapter"></div>
@@ -1091,28 +1108,28 @@ html:has(#premiere[open]){overflow:hidden}
  <div class="short-top">
   <svg class="mark" width="48" height="44" viewBox="0 0 48 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#ff7341" d="M1 20 47 2 16 25z"/><path fill="#ef4721" d="M16 25 18 39 47 2z"/><path fill="#ffab65" d="M18 39 25 30 21 27z"/><path fill="#ff8250" d="M21 27 47 2 38 37z"/><path d="M1 20 47 2 16 25M21 27 47 2 38 37" stroke="#ffddb7" stroke-width=".8" fill="none"/></svg><h2 id="film-name">How tasks <i>evolve</i></h2>
   <span>EvoWork &nbsp; / &nbsp; Pipeline</span>
-  <button id="synthesis-map" title="Pause on the six stages and two feedback paths" aria-label="Explore the pipeline map"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Map</button>
-  <button id="long-film" title="Play the narrated walkthrough"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Walkthrough <small>3:58</small></button>
+  <button id="synthesis-map" title="Pause on the eight stages and four feedback loops" aria-label="Explore the pipeline map"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Map</button>
+  <button id="long-film" title="Play the procurement case study"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Case study <small>3:58</small></button>
   <button id="short-close" aria-label="Close short film"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
  </div>
  <div class="short-screen">
  <div class="short-frame">
-   <video id="short-video" aria-label="EvoWork, How tasks evolve" preload="none" poster="assets/poster-d4505cafb222.webp" playsinline controls></video>
+   <video id="short-video" aria-label="EvoWork, How tasks evolve" preload="none" poster="assets/poster-104cfa8c852f.webp" playsinline controls></video>
    <canvas id="mix-still" width="1600" height="900" hidden aria-hidden="true"></canvas>
    <div id="short-hot" role="group" aria-label="Play a stage or a feedback path" hidden></div>
-   <a hidden id="short-error" download="EvoWork-Synthesis.mp4">Save the film <svg class="icon" aria-hidden="true"><use href="#i-save"/></svg></a>
+   <a hidden id="short-error" download="EvoWork-Evolution.mp4">Save the film <svg class="icon" aria-hidden="true"><use href="#i-save"/></svg></a>
  </div>
  <div hidden id="short-captions" lang="zh-Hans"></div>
  <div class="short-tools">
    <button id="short-play" aria-label="Play short film" autofocus><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
-   <label class="chapters"><span id="short-index">0:00</span><span id="short-name">Six stages</span><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg><select id="short-chapters" aria-label="Short film chapters"></select></label>
+   <label class="chapters"><span id="short-index">0:00</span><span id="short-name">Eight stages</span><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg><select id="short-chapters" aria-label="Short film chapters"></select></label>
    <div class="short-scrub">
     <div class="short-line"></div>
-    <input type="range" id="short-seek" aria-label="Film position" min="0" max="120" step="0.01" value="0">
+    <input type="range" id="short-seek" aria-label="Film position" min="0" max="216" step="0.01" value="0">
    </div>
-   <span class="short-time"><span id="short-time">0:00</span><span> / 2:00</span></span>
+   <span class="short-time"><span id="short-time">0:00</span><span> / 3:36</span></span>
    <label class="brief-mix"><svg class="icon" aria-hidden="true"><use href="#i-wave"/></svg><span id="short-mix-title">Score</span><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg>
-    <select id="short-mix" aria-label="Pipeline audio"><option value="synthesis">Score</option><option value="synthesis-zh" lang="zh-Hans">中文讲解</option></select>
+    <select id="short-mix" aria-label="Pipeline audio"><option value="evolution">Score</option><option value="evolution-zh" lang="zh-Hans">中文讲解</option></select>
    </label>
    <button id="short-sound" aria-label="Mute"><svg class="icon" aria-hidden="true"><use href="#i-sound"/></svg></button>
    <label class="subtitles" title="Subtitles"><b>CC</b><span id="short-lang"></span><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg>
@@ -1124,7 +1141,7 @@ html:has(#premiere[open]){overflow:hidden}
 </dialog>
 <dialog id="cinema" aria-labelledby="film-title" aria-describedby="film-description">
   <div class="cinema-head">
-    <svg class="mark" width="48" height="44" viewBox="0 0 48 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#ff7341" d="M1 20 47 2 16 25z"/><path fill="#ef4721" d="M16 25 18 39 47 2z"/><path fill="#ffab65" d="M18 39 25 30 21 27z"/><path fill="#ff8250" d="M21 27 47 2 38 37z"/><path d="M1 20 47 2 16 25M21 27 47 2 38 37" stroke="#ffddb7" stroke-width=".8" fill="none"/></svg><h2 id="film-title">Inside <i>EvoWork</i></h2><span>Task synthesis and evolution</span>
+    <svg class="mark" width="48" height="44" viewBox="0 0 48 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#ff7341" d="M1 20 47 2 16 25z"/><path fill="#ef4721" d="M16 25 18 39 47 2z"/><path fill="#ffab65" d="M18 39 25 30 21 27z"/><path fill="#ff8250" d="M21 27 47 2 38 37z"/><path d="M1 20 47 2 16 25M21 27 47 2 38 37" stroke="#ffddb7" stroke-width=".8" fill="none"/></svg><h2 id="film-title">Inside <i>EvoWork</i></h2><span>Procurement case study</span>
     <button id="go-map" title="Pause at the interactive architecture diagram" aria-label="Return to the architecture map"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Map</button>
     <button id="leave" aria-label="Close film" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
   </div>
@@ -2323,21 +2340,24 @@ document.addEventListener('DOMContentLoaded',()=>{
 },{once:true})
 })()
 
-const shortData={"chapters": [[0, "The EvoWork pipeline"], [8, "Plan and review"], [18, "Test a minimal task"], [28, "Build the workplace"], [38, "Review and freeze"], [46, "Blind evaluation"], [56, "Diagnose the run"], [66, "Repair or evolve?"], [72, "The difficulty pool"], [84, "The software pool"], [96, "The next planning round"], [100, "An evolved task"], [110, "Across occupations"], [114, "The complete loop"]], "cues": [[0.2, 3.96, "怎样把真实工作变成协作任务？", "How can a real workflow become a test of collaboration?"], [4.04, 7.94, "六步生成任务，两条回路改进下一轮出题。", "Follow the six stages, then the two paths that change the next task."], [8.07, 12.33, "出题模型先结合流程、规则和工具，制定计划。", "The author combines a workflow, rules and available tools into a plan."], [12.44, 17.93, "审查者再核对付款规则。签收就付，缺凭证就先核实。", "A reviewer checks the policy. Pay on receipt. Otherwise, hold payment and ask for proof."], [18.05, 22.66, "先搭最小环境，跑一遍标准解法。", "Run a minimal version of the task. Replay the reference solution."], [22.74, 27.92, "合并查询也该通过。若把付款金额改错，就必须拦住。", "A shorter valid path should pass. Change only the amount to break the rule. The grader must catch it."], [28.06, 32.68, "小样跑通，再让采购、仓库和财务共用一笔订单。", "Build a workplace where purchasing, receiving and finance share one order."], [32.77, 37.91, "接入工具，重放参考解，核对付款和原始订单。", "Add tools and checks. Replay the solution and verify payment and order integrity."], [38.06, 42.03, "再复核证据能否找到，其他解法能否通过。", "Can the solver find the evidence? Will valid alternatives pass review?"], [42.09, 45.9, "再把题面、环境和评分规则一起锁定。", "Freeze the brief, workplace and checks together."], [46.05, 50.77, "换个模型盲测。只给任务和工具，隐藏答案和评分规则。", "A different model gets the task and tools. The solution and checks stay private."], [50.86, 55.92, "比如，模型暂缓了付款，却把核实邮件留在了草稿箱。", "In this example the agent holds payment but leaves its request in drafts."], [56.06, 60.67, "对照操作记录。款没付，邮件也没发出。", "Compare the tool calls with the final state. Payment is on hold, but there is no sent message."], [60.77, 65.96, "是模型的问题吗？先重放发送操作，验证工具能用。", "Whose error was it? A reviewer first replays the send operation to check the tool."], [66.05, 68.96, "题有问题，修好再冻结、重测。", "A task or tool defect sends the task back for repair, freezing and retesting."], [69.03, 71.96, "核实模型表现，再更新难度记录。", "Only verified evidence about the solver can update difficulty."], [72.06, 76.23, "橙线提炼出一个共性问题，操作生效了吗？", "The orange path keeps a reusable check. Did the action take effect?"], [76.3, 80.63, "三道真实会计题，都要查金额是否入账。", "Three recorded accounting tasks ask whether a calculated amount reached the ledger."], [80.67, 83.92, "去重后，相关记录从零条变为三条。", "Across two snapshots, the count of eligible observations rose from zero to three."], [84.06, 88.66, "蓝线汇总缺失的工具。开发、验证后再发布。", "The blue path collects missing tools during construction. Merge requests, build and test before release."], [88.77, 92.44, "早期这四十道题，都没有邮件工具。", "In an early batch, all 40 tasks had file access and none had email."], [92.5, 95.96, "同样的岗位，新版能选邮件和聊天。", "For the same occupations, the new planner can select email and chat."], [96.05, 99.95, "两条线回到规划。更新只给下一轮用。", "Both paths feed the next planning round. Existing tasks keep their versions."], [100.03, 104.65, "看看新题怎么设计。拆成两笔，只有一笔已签收。", "A new design splits one invoice in two. Only one has proof of delivery."], [104.7, 109.91, "付清已签收的那笔。另一笔暂缓，还得真的发信核实。", "Pay $1,440. Hold $960 and actually send a request for proof to the warehouse."], [110.02, 113.96, "客服和排班也一样。同事能接手了吗？", "For support and scheduling too, can the next person take over?"], [114.03, 119.57, "题目就这样演化。每轮验证的经验，都能用来设计下一轮任务。", "This is how EvoWork evolves tasks. Evidence from one round shapes the next test of collaboration."]], "duration": 120}
+const shortData={"chapters": [[0, "How EvoWork evolves"], [10, "Find and verify sources"], [24, "Match and test software"], [36, "Connect occupations"], [46, "Design the SOP"], [54, "Independent review"], [60, "Prove the core"], [72, "Build the task"], [86, "Test the grader"], [93, "Review and freeze"], [98, "One blind attempt"], [110, "Diagnose the cause"], [124, "Repair the task"], [130, "Update between batches"], [140, "Discover mechanisms"], [152, "Calibrate difficulty"], [164, "Extend the software"], [176, "Fill evidence gaps"], [188, "Archive the run"], [198, "Design the next task"], [210, "The complete system"]], "cues": [[0.25, 4.42, "怎样让模型学会和各行各业的人协作？", "How can models learn to work with people across professions?"], [4.55, 9.989999999999998, "从岗位出发，八步造出一道题，四条回路改进下一批。", "Start with a job. Eight stages build a task. Four feedback loops shape the next batch."], [10.12, 14.42, "系统先按职业，自动检索行业规范和业务资料。", "The system searches for standards and working documents by occupation."], [14.55, 19.990000000000002, "下载原文，提取正文，核对发布机构和版本，再审查使用许可。", "Download the original, extract the text, verify the publisher and version, then review usage rights."], [20.12, 23.96, "比如，交货和验收可以发生在不同时间。", "In procurement, delivery and acceptance can happen at different times."], [24.09, 29.1, "再根据真实的开源仓库，匹配能模拟岗位操作的软件。", "Match the job to simulations grounded in real open-source repositories."], [29.23, 35.97, "以仓库为例。试着登记收货，录入质检结果，再查库存，验证工具确实可用。", "For a warehouse, test receiving, recording an inspection and reading inventory. Check the resulting state."], [36.1, 41.519999999999996, "跨职业头脑风暴，会把采购、仓储和财务放到同一条流程里。", "Cross-occupation brainstorming connects purchasing, warehousing and finance."], [41.65, 45.97, "按需引入其他领域的应用，缺少的功能先记下来。", "Bring in relevant apps from other fields. Log any missing capabilities."], [46.1, 49.71, "汇集资料、工具和最新的难点分布。", "Combine verified material, working tools and current difficulty profiles."], [49.84, 53.93, "避开历史任务，设计跨应用的标准操作流程。", "Check for overlap with past tasks, then design a new cross-app procedure."], [54.06, 59.98, "独立审校发现，流程把到货当成了验收。补上核验，交回去复审。", "An independent reviewer spots a flaw. The plan treats arrival as acceptance. Add a check and review again."], [60.11, 64.15, "审校通过，先搭一道题最小的可执行骨架。", "After approval, build the smallest executable core."], [64.28, 68.94, "只改验收状态，正确的处理方式会跟着变吗？", "Vary just the acceptance status. Does the correct action change?"], [69.07, 71.95, "两条路都跑通，再展开整道题。", "Prove both paths before expanding the task."], [72.08, 78.17, "让不同应用共享同一笔业务，填好初始记录，写清用户的目标。", "Populate the apps with linked records and state the user’s goal."], [78.3, 85.94, "再编写参考操作轨迹，逐项列出评分细则，交给确定性程序判分。", "Author a reference trace and a rubric. Encode each check in a deterministic grader."], [86.07, 90.03, "重放参考解和合理的替代方案，都应通过。", "Replay the reference solution. A valid alternative should also pass."], [90.16, 93.28, "漏掉关键操作，就该扣分。", "Omit a required action. The grader must catch it."], [93.41, 97.97, "多轮独立审校，逐项修复，最后冻结版本。", "Run independent reviews, repair defects and freeze the version."], [98.1, 103.89, "换一个上下文完全隔离的模型。它只能看到题面和可用工具。", "A solver in a fresh context sees the task and available tools. The solution and checks stay private."], [104.02, 109.97, "只试一次，不重试。完整记录工具调用和模型输出的推理轨迹。", "One attempt, no retries. Log tool calls and the reasoning trace the solver emits."], [110.1, 116.32000000000001, "一旦失败，独立的诊断模型会对照操作记录、最终状态和判分结果。", "An independent model compares the action trace, final state and grade to diagnose a failure."], [116.45, 123.93, "先确认工具能用、判分正确。再只改可疑的那一步，重放验证原因。", "Check tools and grading. Change only the suspected action in a replay to test the cause."], [124.06, 129.97, "题目或判分器有缺陷，就自动退回构建环节。修好后重新审校。", "A faulty task or grader goes back to construction for repair and another review."], [130.1, 135.0, "核实是业务判断出了错，才把证据送进共享难点库。", "Only verified evidence of a business decision error enters the shared difficulty pool."], [135.13, 139.98000000000002, "一批任务结束后，四条回路统一更新下一批资源。", "At the batch boundary, four feedback loops update resources for the next round."], [140.11, 144.88, "第一条，发现难点。到货记录，能证明验收通过了吗？", "First, discover a decision pattern. Does a delivery record prove acceptance?"], [145.01, 151.97, "筛选新机制时，要核实证据能找到，判断有实际后果，换个场景也成立。", "Screen new mechanisms for discoverable evidence, real consequences and transfer across scenarios."], [152.1, 158.15, "第二条，调整难度。三道真实会计题，都要核对算出的金额有没有入账。", "Second, refine difficulty. Three recorded accounting tasks check whether a calculated amount reached the ledger."], [158.28, 163.96, "去重后，这项判断有了三条可用记录，供下一轮设计参考。", "After deduplication, three observations inform future task design."], [164.09, 168.99, "第三条，扩充软件。已有工具的缺陷，交给维护流程。", "Third, extend the software library. Route defects in existing tools to maintenance."], [169.12, 175.97, "跨职业提出的新需求，经过开发、测试，才能进入下一版工具库。", "Build and test capabilities requested across occupations before adding them to a new release."], [176.1, 181.37, "第四条，补齐材料。验收规则有了，部分退货又该怎么办？", "Fourth, fill gaps in the sources. What governs a partial return?"], [181.5, 187.96, "带着缺口定向检索，重新核对出处、适用范围和许可。", "Target the missing rule, then recheck its origin, scope and permitted uses."], [188.09, 192.5, "每道题从检索到诊断，都有完整的运行记录。", "A run record follows each task from retrieval through diagnosis."], [192.63, 197.91, "优质求解轨迹单独归档。新题作者只拿到汇总经验。", "Archive high-quality solutions separately. New authors see aggregated evidence."], [198.04, 203.65, "下一批，就能这样出题。两批货都到了，只有一批通过验收。", "A possible next task has two deliveries. Only one has passed acceptance."], [203.78, 209.99, "财务要分开处理。仓库也得收到核实请求，才能接着做。", "Finance must handle the lots separately and send the warehouse a request it can act on."], [210.12, 215.55, "让上一轮的经验，变成下一轮更贴近真实工作的协作任务。", "Evidence from one batch shapes more realistic collaboration in the next."]], "duration": 216}
 ;(()=>{
 const modal=id('premiere'),video=id('short-video'),play=id('short-play'),sound=id('short-sound')
 const error=id('short-error'),jump=id('short-chapters'),cc=id('short-sub'),line=id('short-captions')
 const seek=id('short-seek'),expand=id('short-full'),watch=id('watch')
 const {chapters,cues,duration}=shortData
-const direct=['#synthesis','#synthesis-zh','#synthesis-en','#synthesis-score']
-let selected=location.hash==='#synthesis-en'?'en':location.hash==='#synthesis-zh'||/^zh/i.test(navigator.language)?'zh':''
+const direct=['#synthesis','#synthesis-zh','#synthesis-en','#synthesis-score','#loops-zh','#loops-en']
+const deep=direct.includes(location.hash)
+let selected=deep&&location.hash.endsWith('-en')?'en':(deep&&location.hash.endsWith('-zh'))||/^zh/i.test(navigator.language)?'zh':''
 const stream=movieStream('brief'),mix=id('short-mix'),still=id('mix-still'),hot=id('short-hot')
-mix.value=selected==='zh'&&location.hash!=='#synthesis-score'?'synthesis-zh':'synthesis'
+mix.value=selected==='zh'&&location.hash!=='#synthesis-score'?'evolution-zh':'evolution'
 let pending=0
-const atDiagram=t=>t<7.32||t>66.67&&t<71.35||t>96.68&&t<99.33||t>=114.7
-for(const [i,k] of [1,2,3,4,5,6,8,9].entries()){
+const atDiagram=t=>t<9.25||t>124.7&&t<129.26||t>=210.72
+const targets=[10,24,46,60,72,86,98,110,140,152,164,176]
+for(const [i,start] of targets.entries()){
+ const k=chapters.findIndex(ch=>ch[0]===start)
  const b=document.createElement('button')
- const [x,y,w,h]=i<6?[36+i*308,242,308,386]:i===6?[909,789,916,237]:[321,659,599,214]
+ const [x,y,w,h]=i<8?[40+i*230,204,230,330]:[760,565+109*(i-8),646,104]
  b.style.cssText='left:'+x/19.2+'%;top:'+y/10.8+'%;width:'+w/19.2+'%;height:'+h/10.8+'%'
  b.setAttribute('aria-label',chapters[k][1]+' · '+fmt(chapters[k][0]))
  b.title=chapters[k][1]
@@ -2347,7 +2367,7 @@ for(const [i,k] of [1,2,3,4,5,6,8,9].entries()){
 }
 id('synthesis-map').onclick=()=>{
  video.pause()
- to(6.1)
+ to(8.15)
  play.focus({preventScroll:true})
 }
 function mapState(){
@@ -2488,8 +2508,8 @@ function setMix(t,start){
  video.src=source
  if(t)video.currentTime=t
  error.hidden=true
- id('short-mix-title').textContent=mix.value==='synthesis-zh'?'中文':'Score'
- mix.parentElement.classList.toggle('on',mix.value==='synthesis-zh')
+ id('short-mix-title').textContent=mix.value==='evolution-zh'?'中文':'Score'
+ mix.parentElement.classList.toggle('on',mix.value==='evolution-zh')
  position()
  reflect()
  captions()
@@ -2512,14 +2532,14 @@ video.addEventListener('error',()=>{
  error.href=video.src
  error.hidden=false
 })
-function show(start){
+function show(start,at=0){
  if(modal.open||id('film').open||id('cinema').open)return
  closeTour()
  halt()
  modal.showModal()
  error.hidden=true
  video.controls=native=false
- setMix(0,start)
+ setMix(at,start)
  play.focus({preventScroll:true})
 }
 modal.addEventListener('keydown',e=>{
@@ -2562,8 +2582,9 @@ modal.addEventListener('close',()=>{
 })
 document.addEventListener('DOMContentLoaded',()=>{
  watch.onclick=()=>show(true)
+ id('full-process').onclick=()=>show(false,8.15)
  watch.disabled=false
- if(direct.includes(location.hash))show(false)
+ if(direct.includes(location.hash))show(false,location.hash.startsWith('#loops-')?130.88:0)
 },{once:true})
 })()
 
