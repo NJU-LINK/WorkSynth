@@ -14,7 +14,7 @@
 <meta name="citation_pdf_url" content="https://nju-link.github.io/WorkSynth/EvoWork.pdf">
 <meta name="theme-color" content="#090b0f">
 <title>EvoWork — Executable Workplaces for Generalist Agents</title>
-<meta name="description" content="Explore how EvoWork turns real occupational workflows into executable environments for training generalist AI agents.">
+<meta name="description" content="Explore how EvoWork turns real occupational workflows into executable, self-evolving workplaces for training generalist AI agents.">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyBjbGFzcz0ibWFyayIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ0IiB2aWV3Qm94PSIwIDAgNDggNDQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGZpbGw9IiNmZjczNDEiIGQ9Ik0xIDIwIDQ3IDIgMTYgMjV6Ii8+PHBhdGggZmlsbD0iI2VmNDcyMSIgZD0iTTE2IDI1IDE4IDM5IDQ3IDJ6Ii8+PHBhdGggZmlsbD0iI2ZmYWI2NSIgZD0iTTE4IDM5IDI1IDMwIDIxIDI3eiIvPjxwYXRoIGZpbGw9IiNmZjgyNTAiIGQ9Ik0yMSAyNyA0NyAyIDM4IDM3eiIvPjxwYXRoIGQ9Ik0xIDIwIDQ3IDIgMTYgMjVNMjEgMjcgNDcgMiAzOCAzNyIgc3Ryb2tlPSIjZmZkZGI3IiBzdHJva2Utd2lkdGg9Ii44IiBmaWxsPSJub25lIi8+PC9zdmc+">
 <style>@font-face{font-family:Signet;src:url('assets/font-60c06664b5a9.woff2') format('woff2');font-display:swap}
 @font-face{font-family:Signet;src:url('assets/font-6ee678c33f38.woff2') format('woff2');font-style:italic;font-display:swap}
@@ -22,15 +22,15 @@
 @font-face{font-family:Log;src:url('assets/font-52de70091213.woff2') format('woff2');font-display:swap}
 *{box-sizing:border-box}
 body,html,ul,h1,h2,h3,p,pre,button,figure{margin:0;padding:0}
-html{--bg:#0b0c0f;--nav:rgba(11,12,15,.93);--panel:#121419;--panel2:#181a1f;--plain:#100f13;--ink:#f8f3e9;--copy:#c1bfbe;--low:#aaa9aa;--line:#303136;--hard:#49494c;--brand:#ff7546;--button:#f46132;--gain:#86dabc;--loss:#ff926f;--glow:#ff724413;--h:74px;--font:Signet,'Times New Roman',serif;--sans:Sans,Arial,sans-serif;--mono:Log,monospace;background:var(--bg);color-scheme:dark;scroll-padding-top:var(--h);scroll-behavior:smooth}
-html.light{--bg:#f8f4ed;--nav:#f8f4edf2;--plain:#efe9df;--panel:#fffaf3;--panel2:#f0ebe3;--ink:#19181a;--copy:#474440;--low:#625e58;--line:#dad2c9;--hard:#a1988d;--brand:#b53811;--button:#e9531f;--gain:#17775b;--loss:#b33f1e;--glow:#ef602012;color-scheme:light}
+html{--bg:#0b0e12;--nav:rgba(11,14,18,.93);--panel:#12171d;--panel2:#181e25;--plain:#0f1318;--ink:#f7f2e8;--copy:#c3c2bd;--low:#a7a7a4;--line:#2d333b;--hard:#485059;--brand:#d97c4d;--button:#d97c4d;--gain:#7cc9b6;--loss:#d18a76;--glow:#d97c4d14;--h:74px;--font:Signet,'Times New Roman',serif;--sans:Sans,Arial,sans-serif;--mono:Log,monospace;background:var(--bg);color-scheme:dark;scroll-padding-top:var(--h);scroll-behavior:smooth}
+html.light{--bg:#f8f4ed;--nav:#f8f4edf2;--plain:#efe9df;--panel:#fffaf3;--panel2:#f0ebe3;--ink:#20262e;--copy:#454b53;--low:#5f656d;--line:#d8d1c7;--hard:#a49a8e;--brand:#97432f;--button:#b85c36;--gain:#17685e;--loss:#97432f;--glow:#d97c4d12;color-scheme:light}
 body{font:400 16px/1.55 var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
 [hidden]{display:none!important}
 a,button{color:inherit;cursor:pointer;font:inherit;text-decoration:none}
 button{background:none;border:0}
 button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .2s,background-color .2s,border-color .2s,transform .25s}
 :focus-visible{outline:2px solid var(--brand);outline-offset:5px}
-::selection{background:#fd724848;color:var(--ink)}
+::selection{background:#d97c4d48;color:var(--ink)}
 .icon{flex:none;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;width:20px;height:20px;vertical-align:middle}
 a:hover,button:hover{color:var(--brand)}
 .limit{width:min(86.3%,1260px);margin-inline:auto}
@@ -394,7 +394,7 @@ body.touring{padding-bottom:80px}
 #chart .reading strong{display:block;font-size:14px;margin-bottom:5px}
 @media(max-width:740px){#chart .reading{font-size:13.5px}}
 .brand .wordmark:after,h1 .wordmark:after,.filmtype .wordmark:after{
- content:'';position:absolute;background:#ff7840;width:.132em;height:.18em;left:31.1%;top:7%;
+ content:'';position:absolute;background:#d97c4d;width:.132em;height:.18em;left:31.1%;top:7%;
  clip-path:polygon(50% 0,62% 36%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 36%);
 }
 
@@ -914,6 +914,206 @@ html:has(#premiere[open]){overflow:hidden}
 @media(orientation:landscape) and (max-height:640px){
  #short-captions:lang(en){font-size:clamp(9px,1.8vw,12px);line-height:1.14;padding-inline:1%}
 }
+
+/* ------------------------------------------------------------------ paper-synchronized components */
+/* Architecture explorer */
+.ex-toolbar{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:34px 0 18px;font-size:15px;color:var(--copy)}
+#full-process{display:inline-flex;gap:9px;align-items:center;color:var(--ink);font-weight:540}
+#full-process .icon{width:17px;height:17px;color:var(--brand)}
+#full-process small{font:12px var(--mono);color:var(--low)}
+#open-fig1{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--hard);border-radius:5px;padding:10px 14px;font-size:14px;color:var(--ink)}
+#open-fig1 .icon{width:15px;height:15px}
+#open-fig1:hover{border-color:var(--brand)}
+.ex-hint{font:12.5px/1.5 var(--mono);color:var(--low);max-width:460px}
+.ex-map{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:clamp(12px,1.6vw,20px);position:relative;overflow:hidden;margin-top:6px}
+.ex-map:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 18% 0%,var(--glow),transparent 55%);pointer-events:none}
+.ex-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;position:relative;z-index:1}
+.ex-card{position:relative;text-align:left;border:1px solid var(--line);border-radius:7px;background:var(--panel2);padding:15px 15px 14px;display:flex;flex-direction:column;gap:5px;min-height:118px;overflow:hidden;transition:border-color .2s,background .2s,transform .25s,box-shadow .2s}
+.ex-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--edge,var(--hard));opacity:.9}
+.ex-card:hover{border-color:var(--brand);transform:translateY(-2px)}
+.ex-card[aria-pressed=true]{border-color:var(--brand);background:var(--glow);box-shadow:inset 0 0 0 1px var(--brand)}
+.ex-card .ex-k{font:10.5px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--edge)}
+.ex-card b{font:400 clamp(19px,1.55vw,23px)/1.08 var(--font);letter-spacing:-.01em;color:var(--ink)}
+.ex-card small{font:11.5px/1.45 var(--sans);color:var(--copy)}
+.s1{--edge:#5b7ea6}.s2{--edge:#4f8f87}.s3{--edge:#8b93b8}.s4{--edge:#c25a3e}
+.l1{--edge:#2f8f7f}.l2{--edge:#5b7ea6}.l3{--edge:#d97c4d}.l4{--edge:#7d81a8}
+.ex-stages .ex-card:not(:last-child):after{content:"→";position:absolute;right:-15px;top:50%;transform:translateY(-50%);z-index:2;color:var(--brand);font:15px var(--mono);background:var(--panel);width:20px;text-align:center;line-height:20px;pointer-events:none}
+.ex-mid{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:14px 0;flex-wrap:wrap;position:relative;z-index:1}
+.ex-repair{display:inline-flex;align-items:center;gap:9px;font:12px var(--mono);color:var(--loss);border:1px dashed color-mix(in srgb,var(--loss) 55%,transparent);border-radius:20px;padding:7px 12px}
+.ex-repair span{font-size:14px;line-height:1}
+.ex-repair[aria-pressed=true]{background:color-mix(in srgb,var(--loss) 12%,transparent);border-style:solid}
+.ex-batch{font:11.5px/1.5 var(--mono);color:var(--low);text-align:right;max-width:56%}
+.ex-loops .ex-card{min-height:108px}
+.ex-detail{margin-top:14px;border:1px solid var(--line);border-radius:9px;background:linear-gradient(150deg,var(--glow),transparent 55%),var(--panel);padding:clamp(20px,2.4vw,32px)}
+.ex-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start}
+.ex-copy h3{font:400 clamp(28px,2.5vw,38px)/1.05 var(--font);margin:7px 0 9px;letter-spacing:-.015em}
+#ex-kicker{color:var(--brand)}
+#ex-contract{font-size:16.5px;line-height:1.55;color:var(--copy);max-width:820px}
+.ex-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.ex-controls div{display:flex;gap:6px}
+.ex-controls button{border:1px solid var(--hard);border-radius:5px;padding:9px 11px;font-size:13px;display:flex;align-items:center;gap:7px;min-height:38px}
+.ex-controls .icon{width:15px;height:15px}
+#ex-prev .icon{transform:rotate(180deg)}
+#ex-cycle[aria-pressed=true]{border-color:var(--brand);color:var(--brand)}
+.ex-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,42px);margin:26px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.ex-facts dt{font:10.5px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--brand);margin-bottom:8px}
+.ex-facts dd{font-size:14.5px;line-height:1.58;color:var(--copy);margin:0}
+
+/* Result and evolution charts */
+.panel{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:clamp(20px,2.6vw,34px);margin-top:22px}
+.panel .plothead{align-items:flex-start;margin-bottom:18px}
+.panel .plothead h3{font-size:clamp(26px,2.2vw,34px)}
+#pool-panel{margin-top:46px}
+.chart-wrap{position:relative;min-width:0}
+.chart-wrap svg{width:100%;height:auto;display:block;overflow:visible}
+.chart-tip{position:absolute;pointer-events:none;background:var(--nav);border:1px solid var(--hard);border-radius:6px;padding:8px 11px;font:12px/1.5 var(--mono);color:var(--ink);z-index:4;box-shadow:0 2px 14px #0004;max-width:260px;transform:translate(-50%,-118%)}
+.chart-wrap .grid{stroke:var(--line);stroke-width:1}
+.chart-wrap .axis{stroke:var(--hard);stroke-width:1.2}
+.chart-wrap .tick{font:10.5px var(--mono);fill:var(--low)}
+.chart-wrap .lbl{font:600 13px var(--sans);fill:var(--ink)}
+.chart-wrap .sub{font:10.5px var(--sans);fill:var(--low)}
+.chart-wrap .val{font:600 12px var(--mono);fill:var(--ink)}
+.chart-wrap .val.pos{fill:var(--gain)}
+.chart-wrap .val.neg{fill:var(--loss)}
+.chart-wrap .val.h2c{fill:var(--brand)}
+.chart-wrap .sub.passc{fill:var(--gain)}
+.chart-wrap .mech{font:11px var(--mono);fill:var(--ink)}
+.chart-wrap .srow{cursor:pointer;outline:none}
+.chart-wrap .srow .hit{fill:transparent}
+.chart-wrap .srow:hover .hit,.chart-wrap .srow.on .hit,.chart-wrap .srow:focus-visible .hit{fill:var(--glow)}
+.chart-wrap .bar-pos{fill:var(--gain)}
+.chart-wrap .bar-neg{fill:var(--loss)}
+.chart-wrap .bar-base{fill:var(--hard);opacity:.8}
+.chart-wrap .bar-mid{fill:var(--gain);opacity:.55}
+.chart-wrap .bar-total{fill:var(--hard);opacity:.28}
+.chart-wrap .bar-only{fill:var(--loss);opacity:.85}
+.chart-wrap path.h1{stroke:var(--gain);fill:none;stroke-width:2}
+.chart-wrap path.h2{stroke:var(--brand);fill:none;stroke-width:2;stroke-dasharray:5 4}
+.chart-wrap circle.h1{fill:var(--gain);opacity:.68}
+.chart-wrap circle.h2{fill:var(--brand);opacity:.68}
+.chart-wrap .seed{stroke:var(--hard);stroke-dasharray:2 4}
+.chart-wrap .wire{stroke:var(--hard);stroke-width:1.6}
+.chart-wrap .mean{fill:var(--ink)}
+.chart-wrap .pass{fill:var(--gain)}
+.chart-wrap .ci{stroke-width:2.6;opacity:.55}
+.chart-wrap .ci.h1c{stroke:var(--gain)}
+.chart-wrap .ci.h2c{stroke:var(--brand)}
+.chart-wrap .ci-dot.h1c{fill:var(--gain)}
+.chart-wrap .ci-dot.h2c{fill:var(--brand)}
+.legend.key-pair{justify-content:flex-start;min-height:0;margin:0;font:12px var(--mono);gap:18px}
+.legend.key-pair i{padding-left:14px}
+.legend.key-pair i:before{top:4px;width:7px;height:7px}
+.legend i.h1c{color:var(--gain)}
+.legend i.h2c{color:var(--brand)}
+.legend i.seedc{color:var(--low)}
+.legend i.meanc{color:var(--ink)}
+.legend i.passc{color:var(--gain)}
+.legend i.onlyc{color:var(--loss)}
+#ablation-legend{min-height:0;margin:0}
+.subplot{margin-top:clamp(38px,4.4vw,62px);border-top:1px solid var(--line);padding-top:30px}
+.subplot .reading{margin-top:18px}
+.tablewrap{overflow-x:auto;margin:6px 0 0}
+.datatable{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
+.datatable caption{text-align:left;font:11.5px/1.5 var(--mono);color:var(--low);padding:0 0 14px}
+.datatable th{font:10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--low);text-align:left;padding:9px 10px;border-bottom:1px solid var(--hard);white-space:nowrap}
+.datatable td{padding:10px;border-bottom:1px solid var(--line);color:var(--copy);vertical-align:top}
+.datatable td.b{color:var(--ink);font-weight:550}
+.datatable td small{display:block;font:10.5px/1.4 var(--sans);color:var(--low);margin-top:3px}
+.datatable .pos{color:var(--gain);font-family:var(--mono)}
+.datatable .neg{color:var(--loss);font-family:var(--mono)}
+.statrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;margin-top:18px}
+.statrow li{border:1px solid var(--line);border-radius:7px;padding:14px 15px;background:var(--panel2)}
+.statrow strong{display:block;font:400 clamp(26px,2.4vw,34px)/1 var(--font);color:var(--ink);margin-bottom:5px;letter-spacing:-.01em}
+.statrow span{font-size:12.5px;line-height:1.45;color:var(--copy)}
+.statrow.compact{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}
+.statrow.compact strong{font-size:clamp(24px,2.1vw,30px)}
+.mininote{font:11.5px/1.6 var(--mono);color:var(--low);margin-top:18px}
+#audit{align-items:start}
+.casegraph .segment{flex-wrap:wrap;width:fit-content;max-width:100%}
+.casegraph .segment button{padding:7px 13px;font-size:13px}
+.mixbar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:20px 0 14px;box-shadow:0 0 0 1px var(--line)}
+.mixbar i{display:block;min-width:2px}
+.m1{background:#17685e}.m2{background:#364f68}.m3{background:#d97c4d}.m4{background:#97432f}.m5{background:#8b93b8}
+.mixkey{list-style:none;display:grid;gap:7px;font-size:13px;line-height:1.45;color:var(--copy)}
+.mixkey li{display:flex;gap:9px;align-items:baseline}
+.mixkey i{width:9px;height:9px;border-radius:2px;flex:none;transform:translateY(1px)}
+.mixkey b{font:11.5px var(--mono);color:var(--ink);min-width:2.6em}
+.gpt-strip{margin-top:4px}
+
+/* Citation cover */
+#cite .cite-row{grid-template-columns:.78fr .6fr 1fr;gap:clamp(20px,2.6vw,34px);align-items:center}
+.cover{display:block;padding:0;border:1px solid var(--line);border-radius:7px;background:var(--panel);overflow:hidden;box-shadow:0 10px 38px #0003;line-height:0}
+.cover img{display:block;width:100%;height:auto}
+.cover:hover{border-color:var(--brand);transform:translateY(-3px)}
+#open-cover{margin-top:13px}
+#open-cover .icon{width:16px;height:16px}
+
+/* Figure lightbox */
+html:has(#figurebox[open]){overflow:hidden}
+#figurebox{position:fixed;inset:0;margin:auto;width:min(94vw,1460px);height:fit-content;max-height:100dvh;padding:0;border:0;background:transparent;color:#faf5eb;color-scheme:dark;overflow:visible}
+#figurebox::backdrop{background:rgba(5,6,10,.95);backdrop-filter:blur(20px)}
+.fig-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:0 0 10px}
+#fig-title{font:400 28px/1.1 var(--font);letter-spacing:-.02em;margin:5px 0 0}
+#fig-kicker{color:#d97c4d}
+#fig-close{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none}
+#fig-close:hover{background:#ffffff14}
+#fig-close .icon{width:22px;height:22px}
+.fig-body{background:#fff;border-radius:8px;padding:clamp(8px,1.2vw,18px);display:grid;place-items:center}
+#fig-img{max-width:100%;max-height:calc(100dvh - 250px);width:auto;height:auto;display:block}
+.fig-foot{padding-top:10px}
+#fig-caption{font-size:13.5px;line-height:1.55;color:#cfcbc4;max-width:1100px}
+.fig-nav{display:flex;gap:12px;justify-content:flex-end;margin-top:8px}
+.fig-nav button{display:flex;gap:7px;align-items:center;font-size:13px;color:#e8e3da;border:1px solid #ffffff33;border-radius:5px;padding:8px 12px}
+.fig-nav button:hover{color:#ffb894;border-color:#ffb89466}
+.fig-nav .icon{width:14px;height:14px}
+#fig-prev .icon{transform:rotate(180deg)}
+@media(prefers-reduced-motion:no-preference){
+ #figurebox[open],#figurebox[open]::backdrop{animation:blackout .3s ease-out}
+}
+
+@media(max-width:1100px){
+ .ex-card{min-height:126px}
+ .ex-hint{max-width:100%}
+}
+@media(max-width:910px){
+ .ex-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ex-stages .ex-card:not(:last-child):after{display:none}
+ .ex-head{grid-template-columns:1fr}
+ .ex-controls{justify-content:flex-start}
+ .ex-facts{grid-template-columns:1fr;gap:18px}
+ .ex-batch{text-align:left;max-width:100%}
+ .statrow,.statrow.compact{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #cite .cite-row{grid-template-columns:1fr 1fr}
+ .cover{grid-column:1/-1;max-width:320px;justify-self:start}
+}
+@media(max-width:740px){
+ .ex-toolbar{gap:14px;margin-top:26px}
+ .ex-card{min-height:0;padding:13px}
+ .ex-card b{font-size:21px}
+ .ex-card small{font-size:11px}
+ .ex-mid{gap:9px}
+ .ex-batch{font-size:10.5px}
+ .ex-detail{padding:19px 16px}
+ #ex-contract{font-size:15px}
+ .ex-facts dd{font-size:13.5px}
+ .panel{padding:19px 15px}
+ .panel .plothead h3{font-size:26px}
+ .statrow,.statrow.compact{grid-template-columns:1fr 1fr}
+ .statrow li{padding:12px}
+ .statrow strong{font-size:26px}
+ #cite .cite-row{grid-template-columns:1fr}
+ .cover{max-width:270px}
+ .fig-head{align-items:center}
+ #fig-title{font-size:22px}
+ #fig-caption{font-size:12.5px}
+ #fig-img{max-height:calc(100dvh - 220px)}
+ .fig-nav button{font-size:12px;padding:7px 9px}
+}
+@media(max-width:420px){
+ .ex-row{grid-template-columns:1fr}
+ .ex-card{min-height:0}
+ .statrow,.statrow.compact{grid-template-columns:1fr}
+}
 </style>
 <link rel="preload" href="assets/sky-06e91fd9c628.webp" as="image">
 <link rel="preload" href="assets/center-8bd0764c7ed1.webp" as="image">
@@ -966,9 +1166,9 @@ html:has(#premiere[open]){overflow:hidden}
   <div class="limit headline">
     <div class="overline"><b></b>NJU-LINK Research <i></i> Nanjing University</div>
     <h1 aria-label="EvoWork"><span class="wordmark">Evo<i>Work</i><svg viewBox="0 0 170 45" aria-hidden="true"><path d="M0 37C27 10 97 52 170 4C115 49 28 21 0 37" fill="currentColor"/></svg></span></h1>
-    <p>How can AI work alongside people across professions? EvoWork turns real workflows into simulated workplaces where agents can practice.</p>
+    <p>How can AI work alongside people across professions? EvoWork turns real occupational workflows into verified, executable workplaces where agents practice — and where every blind failure repairs the next batch.</p>
     <div class="actions"><button class="btn primary" id="watch" aria-haspopup="dialog" aria-controls="premiere" disabled><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Watch the pipeline <small>3:36</small></button><a class="btn" href="#workplaces">Try a task <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-    <div class="extras"><button id="walkthrough" aria-controls="cinema" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Case study <span>3:58</span></button><em></em><button id="tour"><svg class="icon" aria-hidden="true"><use href="#i-wave"/></svg> Audio tour <span>1:10</span></button><em></em><a href="#results"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg> View results <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    <div class="extras"><button id="walkthrough" aria-controls="cinema" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Case study <span>3:58</span></button><em></em><button id="tour"><svg class="icon" aria-hidden="true"><use href="#i-wave"/></svg> Audio tour <span>1:32</span></button><em></em><a href="#results"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg> View results <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
   </div>
 </div>
 <ul class="limit metrics">
@@ -983,7 +1183,7 @@ html:has(#premiere[open]){overflow:hidden}
 <section class="chapter" id="workplaces"><div class="limit">
  <div class="overline"><span>01</span><b></b>Interactive demo</div>
  <h2>Take a seat at <i>the desk.</i></h2>
- <p class="lead">Read the brief, check the records and make a decision. The verifier checks what actually changed in the workplace. These three examples illustrate how it works.</p>
+ <p class="lead">Read the brief, check the records and make a decision. The verifier checks what actually changed in the workplace. These three examples illustrate how a frozen task works.</p>
  <div class="casetabs" role="group" aria-label="Select an example task">
    <button aria-pressed="true"><small>01</small> Purchasing</button>
    <button aria-pressed="false"><small>02</small> Travel</button>
@@ -1005,34 +1205,53 @@ html:has(#premiere[open]){overflow:hidden}
 
 <section class="chapter" id="pipeline"><div class="limit">
   <div class="overline"><span>02</span><b></b>How it works</div>
-  <h2>One invoice, <i>from plan to diagnosis.</i></h2>
-  <p class="lead">This case follows two of the four feedback loops. The orange path shows how evidence shapes difficulty. The blue path shows how missing tools enter the software library.</p>
-  <div class="atlas-head"><button id="full-process" aria-controls="premiere" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Explore all 8 stages and 4 loops</button><button class="play-map" aria-controls="cinema" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Watch the case <small>3:58</small></button></div>
-  <div class="atlas" style="--sprites:url('assets/steps-98c37ef38eaf.webp')">
-    <img src="assets/diagram-716d75c90d8c.webp" width="2400" height="1080" loading="lazy" alt="An invoice flows through planning, testing, building, freezing, a blind trial and diagnosis. Diagnoses return to planning through the difficulty pool. Tool gaps return to the input stage through the software pool.">
-    <div id="diagram" role="group" aria-label="Explore the architecture by chapter"></div>
+  <h2>Four stages. <i>Four loops that learn.</i></h2>
+  <p class="lead">A task is assembled from verified sources and real tools, sketched as a state-dependency skeleton, tested blind in an isolated workplace, and diagnosed assertion by assertion. Between batches, four closed loops turn what the last wave found into what the next wave can do.</p>
+  <div class="ex-toolbar">
+    <button id="full-process" aria-controls="premiere" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Watch the pipeline film <small>3:36</small></button>
+    <button id="open-fig1"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg> Paper Figure 1</button>
+    <span class="ex-hint">Select any stage, loop, or the repair path to inspect its contract, rationale, example, and measured effect.</span>
   </div>
-  <div class="mechanism">
-    <div class="stages" role="group" aria-label="Verification stages">
-      <button aria-pressed="true"><span>01</span><b>Plan</b></button>
-      <button aria-pressed="false"><span>02</span><b>Test feasibility</b></button>
-      <button aria-pressed="false"><span>03</span><b>Build</b></button>
-      <button aria-pressed="false"><span>04</span><b>Review &amp; freeze</b></button>
-      <button aria-pressed="false"><span>05</span><b>Blind test</b></button>
-      <button aria-pressed="false"><span>06</span><b>Diagnose</b></button>
+  <div class="ex-map" id="ex-map">
+    <div class="ex-row ex-stages" role="group" aria-label="Four stages of the EvoWork spine">
+      <button class="ex-card s1" data-ex="s1" aria-pressed="true"><span class="ex-k">Stage I</span><b>Grounded Assets</b><small>200 O*NET profiles · 1,493 workflows · 145 MCP packages</small></button>
+      <button class="ex-card s2" data-ex="s2" aria-pressed="false"><span class="ex-k">Stage II</span><b>Skeleton-First Authoring</b><small>SOP portfolio · 3–5 app DAGs · independent review</small></button>
+      <button class="ex-card s3" data-ex="s3" aria-pressed="false"><span class="ex-k">Stage III</span><b>Isolated Blind Eval</b><small>Blind solver · Docker + bubblewrap · no reference</small></button>
+      <button class="ex-card s4" data-ex="s4" aria-pressed="false"><span class="ex-k">Stage IV</span><b>Causal Diagnosis</b><small>Per-assertion telemetry · mechanism attribution</small></button>
     </div>
-    <div class="stage-notes">
-      <div aria-live="polite" id="stage-info"></div>
-      <button id="stage-film" aria-controls="cinema" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Watch this stage <small></small></button>
-      <div class="stage-controls"><button id="autoplay"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Cycle stages</button>
-      <div><button id="back" aria-label="Previous stage"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-      <button id="next" aria-label="Next stage"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></div>
+    <div class="ex-mid">
+      <button class="ex-repair" data-ex="r1" aria-pressed="false"><span aria-hidden="true">↺</span> Inner loop · defect repair, ≤ 5 rounds</button>
+      <span class="ex-batch">Batch boundary · snapshots are content-addressed; new waves resolve the new pointer</span>
     </div>
+    <div class="ex-row ex-loops" role="group" aria-label="Four closed loops, refreshed at batch boundaries">
+      <button class="ex-card l1" data-ex="l1" aria-pressed="false"><span class="ex-k">Loop 1</span><b>Difficulty Pool</b><small>9 → 48 mechanisms · 25 → 339 observations</small></button>
+      <button class="ex-card l2" data-ex="l2" aria-pressed="false"><span class="ex-k">Loop 2</span><b>Software Ecosystem</b><small>0% → 100% plan adoption · 24 apps</small></button>
+      <button class="ex-card l3" data-ex="l3" aria-pressed="false"><span class="ex-k">Loop 3</span><b>Normative Material Gaps</b><small>13 queued gaps · 73.9% federal .gov monoculture</small></button>
+      <button class="ex-card l4" data-ex="l4" aria-pressed="false"><span class="ex-k">Loop 4</span><b>Verified Trajectory Archive</b><small>SFT · DPO · RFT/GRPO · EvoWork-Bench</small></button>
+    </div>
+  </div>
+  <div class="ex-detail" aria-live="polite">
+    <div class="ex-head">
+      <div class="ex-copy">
+        <div class="label" id="ex-kicker"></div>
+        <h3 id="ex-title"></h3>
+        <p id="ex-contract"></p>
+      </div>
+      <div class="ex-controls">
+        <div><button id="ex-prev" aria-label="Previous element"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><button id="ex-next" aria-label="Next element"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+        <button id="ex-cycle"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Cycle</button>
+      </div>
+    </div>
+    <dl class="ex-facts">
+      <div><dt>Why it exists</dt><dd id="ex-why"></dd></div>
+      <div><dt>Concrete example</dt><dd id="ex-example"></dd></div>
+      <div><dt>Measured</dt><dd id="ex-measured"></dd></div>
+    </dl>
   </div>
   <div class="history" id="revisions">
     <div class="overline"><b></b>Beyond one batch</div>
-    <h2>How the next batch <i>changes.</i></h2>
-    <p class="lead">A draft email can look like a completed handoff. How does that observation change what a future agent has to do?</p>
+    <h2>One invoice, <i>through the loops.</i></h2>
+    <p class="lead">A draft email can look like a completed handoff. In the procurement case study, one such observation travels from diagnosis into the difficulty pool, the software pool, and the next batch.</p>
     <div class="hist-tabs" role="group" aria-label="Follow feedback through the pipeline">
       <button>Overview</button><button>Difficulty pool</button><button>Software pool</button><button>Tool coverage</button><button>Next batch</button>
     </div>
@@ -1053,28 +1272,90 @@ html:has(#premiere[open]){overflow:hidden}
 <section class="chapter" id="results"><div class="limit">
   <div class="overline"><span>03</span><b></b>Experimental results</div>
   <h2>The <i>Orthogonal Scissors.</i></h2>
-  <p class="lead">After 100 EvoWork training examples, Qwen3.8-27B got better at preparing documents and checking for missing inputs. It lost ground on some tasks that required changes across multiple apps.</p>
+  <p class="lead">After 100 EvoWork v1 trajectories, Qwen3.8-27B got better at policy verification, restraint under missing inputs, and Chinese completion — and worse at deterministic multi-app execution. Six public benchmarks, seven official test splits, 2,436 strictly paired tasks.</p>
   <div class="plot">
-   <div class="plothead"><div><h3>Transfer across six benchmarks</h3><p>2,436 paired tasks &nbsp;·&nbsp; Qwen3.8-27B &nbsp;·&nbsp; v1 Thinking-SFT</p></div>
-   <div class="segment" role="group" aria-label="Results view"><button aria-pressed="true">Change</button><button aria-pressed="false">Scores</button></div></div>
-   <div id="chart"></div>
-   <div class="legend"></div>
+   <div class="plothead"><div><h3>Transfer across six benchmarks</h3><p>2,436 paired tasks &nbsp;·&nbsp; Qwen3.8-27B &nbsp;·&nbsp; v1 Thinking-SFT (run-04) vs Base</p></div>
+   <div class="segment" role="group" aria-label="Results view"><button aria-pressed="true">Change</button><button aria-pressed="false">Scores</button><button aria-pressed="false">Table</button></div></div>
+   <div class="chart-wrap" id="scissors"></div>
+   <div class="legend" id="scissors-legend"></div>
    <div class="reading" id="reading" aria-live="polite"></div>
   </div>
-  <p class="note">Selected metrics from Sections 5.2 and 5.3. Changes use unrounded scores and are shown in percentage points. Select a row for the test split and paired sample size.</p>
+  <p class="note">Selected rows from Tables 2–3. Changes use unrounded scores and are shown in percentage points. Select a row for its test split, paired sample size, and significance test.</p>
+  <div class="subplot" id="ablation">
+   <div class="plothead"><div><h3>Why the drop: off-policy reasoning compression</h3><p>AutomationBench Public 600 &nbsp;·&nbsp; paired n = 596 &nbsp;·&nbsp; Strict Pass = All-Pos Pass − ONLY-Neg Fail</p></div>
+   <div class="legend" id="ablation-legend"></div></div>
+   <div class="chart-wrap" id="ablation-chart"></div>
+   <div class="reading" id="ablation-reading"></div>
+  </div>
 </div></section>
 
 <section class="chapter" id="evolution"><div class="limit">
   <div class="overline"><span>04</span><b></b>From v1 to v2.1</div>
-  <h2>What the audit <i>uncovered.</i></h2>
-  <p class="lead">The team audited all 161 v1 tasks. Agents had plenty of practice reading files and very little practice sending messages or updating business records.</p>
-  <div class="audit">
-    <div class="casegraph"><div class="label">Paper audit · v1</div>
+  <h2>The loops, <i>measured.</i></h2>
+  <p class="lead">Two production hosts ran independent multi-wave campaigns and published content-addressed difficulty-pool snapshots at every batch boundary. The pools grew, tasks hardened under one fixed blind solver, and the software ecosystem unlocked occupations the v1 distribution had never reached.</p>
+
+  <div class="panel" id="pool-panel">
+    <div class="plothead"><div><h3>Loop 1 · Difficulty-pool growth</h3><p>Verified mechanisms and diagnosed observations per snapshot &nbsp;·&nbsp; 73 snapshots on Host 1 (rev 5 → 77) and 62 on Host 2 (rev 5 → 66)</p></div>
+     <div class="legend key-pair" id="pool-legend"></div></div>
+    <div class="chart-wrap" id="pool-chart"></div>
+    <div class="chart-tip" id="pool-tip" hidden></div>
+    <p class="note">Both hosts start from the same seed baseline: rev 35 held 29 mechanisms and 150 observations. Failed-grading lineages are repaired rather than promoted and never enter pool statistics (24 per host). Snapshots carry generic mechanism descriptions and aggregated statistics only.</p>
+  </div>
+
+  <div class="panel" id="hardening-panel">
+    <div class="plothead"><div><h3>Loop 1 · Progressive blind hardening</h3><p>One fixed blind solver (<code>deepseek-v4.1-flash-1214</code>, xhigh) &nbsp;·&nbsp; mean score and strict Pass@1 by wave (%)</p></div>
+     <div class="legend key-pair" id="hardening-legend"></div></div>
+    <div class="chart-wrap" id="hardening-chart"></div>
+    <div class="gpt-strip chart-wrap" id="gpt-strip"></div>
+    <p class="note">Mean score falls monotonically from 94.5% on the seed wave to 80.2% on the evolved <code>z10f</code> subset; strict Pass@1 falls from 82.9% to 42.9%. Two frozen GPT-6.2-sol tasks exhaust the entire 65,536-token chain-of-thought budget, and hard partial scores span 0.278–0.917.</p>
+  </div>
+
+  <div class="panel" id="eco-panel">
+    <div class="plothead"><div><h3>Loop 2 · Software-ecosystem unlocks</h3><p>Plan adoption, SOP yield, and round-1 plan-review pass rate before and after partial-approval isolation</p></div></div>
+    <div class="chart-wrap" id="eco-chart"></div>
+    <ul class="statrow" id="eco-stats">
+      <li><strong>24</strong><span>cross-occupation applications</span></li>
+      <li><strong>111</strong><span>unmet software proposals queued</span></li>
+      <li><strong>6</strong><span>occupations rescued with zero repair rounds</span></li>
+      <li><strong>≈3.0×</strong><span>throughput after partial-approval isolation</span></li>
+    </ul>
+  </div>
+
+  <div class="panel" id="wilson-panel">
+    <div class="plothead"><div><h3>Mechanism failure rates with Wilson 95% intervals</h3><p>Blind failure rate of the seven diagnosed difficulty mechanisms across the Host 1 and Host 2 pools</p></div>
+     <div class="legend key-pair" id="wilson-legend"></div></div>
+    <div class="chart-wrap" id="wilson-chart"></div>
+    <p class="note">Hover or tap a mechanism for its failing and total counts. Mechanisms absent from the plot had zero diagnosed failures in both pools; empirical rates are never transferred across models or reasoning settings.</p>
+  </div>
+
+  <div class="audit" id="audit">
+    <div class="casegraph"><div class="label">Paper audit · v1 · 161 frozen tasks</div>
     <div class="dotmap" aria-hidden="true"></div><div class="key"><i></i><span id="coverage"></span></div>
-    <div class="segment" aria-label="Show task coverage by application" role="group"><button aria-pressed="true">Files</button><button aria-pressed="false">Email</button><button aria-pressed="false">Chat</button></div></div>
-    <div class="auditcopy"><h3>A wider mix of tools</h3><p>Version 2 restores email and chat tools and adds more tasks that require transactions. The team is testing whether these changes improve transfer.</p>
-    <h3>Fewer calls to build a task</h3><p>Version 2.1 limits repeated reviews and repairs. In two pilot runs, the average number of model calls per task fell from 13.6 to 9.4.</p>
-    <div class="savings"><strong>30.9%</strong> fewer calls per task in the v2.1 pilot</div></div>
+    <div class="segment" aria-label="Show task coverage by application" role="group"><button aria-pressed="true">Mount files</button><button aria-pressed="false">Write files</button><button aria-pressed="false">Write only files</button><button aria-pressed="false">Mount mail</button><button aria-pressed="false">Write chat</button></div>
+    <p class="mininote">4,326 reads vs. 1,010 writes (4.3:1) · 119/161 (73.9%) derive from U.S. federal <code>.gov</code> rules · 152/161 (94.4%) request a memo or report · 161/161 single-turn English</p></div>
+    <div class="auditcopy">
+      <h3>A wider mix of tools</h3>
+      <p>Version 2 rebalances the training portfolio: 35% non-document SaaS CRUD with negative restraint, 25% 3–5-turn incremental workflows with per-turn assertions, 20% document, spreadsheet and financial reconciliation, 10% missing-parameter, tool or policy restraint, and 10% Chinese or bilingual collaboration.</p>
+      <div class="mixbar" role="img" aria-label="v2 target SFT mix: 35% SaaS CRUD, 25% multi-turn incremental, 20% reconciliation, 10% restraint, 10% bilingual">
+        <i style="flex:35" class="m1"></i><i style="flex:25" class="m2"></i><i style="flex:20" class="m3"></i><i style="flex:10" class="m4"></i><i style="flex:10" class="m5"></i>
+      </div>
+      <ul class="mixkey">
+        <li><i class="m1"></i><b>35%</b> non-document SaaS CRUD with negative restraint</li>
+        <li><i class="m2"></i><b>25%</b> 3–5-turn incremental workflows, per-turn assertions</li>
+        <li><i class="m3"></i><b>20%</b> document, spreadsheet, financial reconciliation</li>
+        <li><i class="m4"></i><b>10%</b> missing-parameter, tool, or policy restraint</li>
+        <li><i class="m5"></i><b>10%</b> Chinese / bilingual collaboration</li>
+      </ul>
+      <h3>Fewer calls to build a task</h3>
+      <p>Version 2.1 separates author and reviewer effort, raises the stage timeout to 5,400 seconds, tightens repair caps, and unlinks staged input archives after container preparation — reclaiming about 4.5 GiB of tmpfs RAM and saturating 48–50 Docker slots per host.</p>
+      <div class="savings"><strong>30.9%</strong> fewer model calls per task, from 13.6 to 9.4, in the v2.1 pilot (5.47 → 5.14 slot-hours)</div>
+      <ul class="statrow compact">
+        <li><strong>13</strong><span>Loop 3 · normative material gaps queued in early waves</span></li>
+        <li><strong>65,536</strong><span>Loop 4 · CoT tokens exhausted by two frozen GPT-6.2-sol tasks</span></li>
+        <li><strong>200–220</strong><span>projected frozen tasks per day per node, up from 115–125</span></li>
+      </ul>
+      <p class="mininote">Loop 4 archives per-assertion telemetry and wire-stripped blind trajectories for SFT, DPO, RFT and GRPO. EvoWork-Bench is split by O*NET occupation with SHA-256 exclusion manifests that keep held-out occupations out of training.</p>
+    </div>
   </div>
 </div></section>
 
@@ -1083,8 +1364,10 @@ html:has(#premiere[open]){overflow:hidden}
   <div class="cite-row"><div>
     <h2>Cite <i>EvoWork.</i></h2>
     <p class="lead">NJU-LINK Research Team<br>Nanjing University</p>
-    <a class="btn primary" id="download" href="EvoWork.pdf" download="EvoWork.pdf"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg> Download PDF <small>22 pages</small></a>
+    <a class="btn primary" id="download" href="EvoWork.pdf" download="EvoWork.pdf"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg> Download PDF <small>21 pages</small></a>
+    <button class="btn" id="open-cover"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg> View the paper's first page</button>
   </div>
+  <button class="cover" id="cover-preview" aria-label="Open the paper cover"><img src="assets/diagram-22070f921c5e.webp" width="1012" height="1432" alt="First page of the EvoWork paper: title, abstract, and Figure 1, the four-stage architecture with four closed loops."></button>
   <div class="citation"><div class="label">BibTeX <button id="copy"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Copy</button></div>
   <pre id="bib">@techreport{evowork2026,
   title = {{EvoWork}: Self-Evolving, Source-Grounded
@@ -1108,21 +1391,21 @@ html:has(#premiere[open]){overflow:hidden}
  <div class="short-top">
   <svg class="mark" width="48" height="44" viewBox="0 0 48 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#ff7341" d="M1 20 47 2 16 25z"/><path fill="#ef4721" d="M16 25 18 39 47 2z"/><path fill="#ffab65" d="M18 39 25 30 21 27z"/><path fill="#ff8250" d="M21 27 47 2 38 37z"/><path d="M1 20 47 2 16 25M21 27 47 2 38 37" stroke="#ffddb7" stroke-width=".8" fill="none"/></svg><h2 id="film-name">How tasks <i>evolve</i></h2>
   <span>EvoWork &nbsp; / &nbsp; Pipeline</span>
-  <button id="synthesis-map" title="Pause on the eight stages and four feedback loops" aria-label="Explore the pipeline map"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Map</button>
+  <button id="synthesis-map" title="Pause on the eight stages and four closed loops" aria-label="Explore the pipeline map"><svg class="icon" aria-hidden="true"><use href="#i-flows"/></svg> Map</button>
   <button id="long-film" title="Play the procurement case study"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Case study <small>3:58</small></button>
   <button id="short-close" aria-label="Close short film"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
  </div>
  <div class="short-screen">
  <div class="short-frame">
-   <video id="short-video" aria-label="EvoWork, How tasks evolve" preload="none" poster="assets/poster-104cfa8c852f.webp" playsinline controls></video>
+   <video id="short-video" aria-label="EvoWork, How tasks evolve" preload="none" poster="assets/poster-1282a9944c4c.webp" playsinline controls></video>
    <canvas id="mix-still" width="1600" height="900" hidden aria-hidden="true"></canvas>
-   <div id="short-hot" role="group" aria-label="Play a stage or a feedback path" hidden></div>
+   <div id="short-hot" role="group" aria-label="Play a stage or a closed loop" hidden></div>
    <a hidden id="short-error" download="EvoWork-Evolution.mp4">Save the film <svg class="icon" aria-hidden="true"><use href="#i-save"/></svg></a>
  </div>
  <div hidden id="short-captions" lang="zh-Hans"></div>
  <div class="short-tools">
    <button id="short-play" aria-label="Play short film" autofocus><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
-   <label class="chapters"><span id="short-index">0:00</span><span id="short-name">Eight stages</span><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg><select id="short-chapters" aria-label="Short film chapters"></select></label>
+   <label class="chapters"><span id="short-index">0:00</span><span id="short-name">How EvoWork evolves</span><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg><select id="short-chapters" aria-label="Short film chapters"></select></label>
    <div class="short-scrub">
     <div class="short-line"></div>
     <input type="range" id="short-seek" aria-label="Film position" min="0" max="216" step="0.01" value="0">
@@ -1170,7 +1453,16 @@ html:has(#premiere[open]){overflow:hidden}
      <select id="film-sub" aria-label="Subtitles"><option value="">Off</option><option value="zh" lang="zh-Hans">简体中文</option><option value="en">English</option></select>
     </label>
   </div>
-  <p id="film-description">Follow one invoice through six stages of task synthesis and two feedback paths. Use Map to pause on the full diagram and select a stage.</p>
+  <p id="film-description">Follow one invoice through one workplace: planning, feasibility, construction, a blind trial and diagnosis — then see how the evidence returns to the next batch. Use Map to pause on the diagram and select a station.</p>
+</dialog>
+<dialog id="figurebox" aria-labelledby="fig-title">
+  <div class="fig-head">
+    <div><span class="label" id="fig-kicker">Paper figure</span><h2 id="fig-title"></h2></div>
+    <button id="fig-close" aria-label="Close figure"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="fig-body"><img id="fig-img" alt=""></div>
+  <div class="fig-foot"><p id="fig-caption"></p>
+    <div class="fig-nav"><button id="fig-prev"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg> Previous</button><button id="fig-next">Next <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></div>
 </dialog>
 <audio id="audio" preload="none" src="media/tour.mp3"></audio>
 <div class="player" role="region" aria-label="Audio tour" hidden>
@@ -1180,7 +1472,7 @@ html:has(#premiere[open]){overflow:hidden}
     <button id="cc" aria-pressed="false" aria-label="Show captions">CC</button><button id="stop" aria-label="Close audio tour"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
   </div>
 </div>
-<script>const scene={"sky": "assets/sky-06e91fd9c628.webp", "day": "assets/day-418e30a5b733.webp", "cloud": "assets/cloud-6170fcf045b4.webp", "ridge": "assets/ridge-ca0bd45eb384.webp", "distant": "assets/distant-e4c0a73afa01.webp", "center": "assets/center-8bd0764c7ed1.webp", "middle": "assets/middle-22fe1763768a.webp", "avenue": "assets/avenue-203c3d16387d.webp", "rail": "assets/rail-874ba6ec3dd0.webp", "near": "assets/near-d19e3634de2b.webp"}, tourData={"chapters": [{"id": "overview", "title": "EvoWork", "time": 0.0, "text": "Imagine a city built for AI agents. Every office has a job to do, rules to follow, and software that remembers what you changed. That\u2019s the idea behind EvoWork."}, {"id": "workplaces", "title": "A day at work", "time": 11.371, "text": "Suppose you\u2019re processing an invoice. The amount looks right. But has the shipment arrived? In this example, the answer is in the receiving log. A single missing record changes what the agent should do."}, {"id": "pipeline", "title": "Six checks", "time": 23.787, "text": "Each workplace starts with a real occupational workflow. We build a small working task, test the rules, then add the rest of the environment. A different model tries it blind. When a task fails, we investigate why. Those lessons shape the next round."}, {"id": "results", "title": "The Orthogonal Scissors", "time": 40.0, "text": "We trained a model on just one hundred examples. Its JobBench score rose by more than seven percentage points. Yet some tasks that required changes across applications got harder. We call this split the orthogonal scissors."}, {"id": "evolution", "title": "The next version", "time": 54.805, "text": "The training data offered a clue. Almost every workplace included documents, but agents rarely had to send messages. We redesigned the mix of tools in version two. Now we can test whether more practice with transactions closes the gap."}], "duration": 69.995};
+<script>const scene={"sky": "assets/sky-06e91fd9c628.webp", "day": "assets/day-418e30a5b733.webp", "cloud": "assets/cloud-6170fcf045b4.webp", "ridge": "assets/ridge-ca0bd45eb384.webp", "distant": "assets/distant-e4c0a73afa01.webp", "center": "assets/center-8bd0764c7ed1.webp", "middle": "assets/middle-22fe1763768a.webp", "avenue": "assets/avenue-203c3d16387d.webp", "rail": "assets/rail-874ba6ec3dd0.webp", "near": "assets/near-d19e3634de2b.webp"}, tourData={"chapters": [{"id": "overview", "title": "EvoWork", "time": 0.0, "text": "Imagine a city of offices, each with a real job to do. EvoWork builds those workplaces for AI agents: two hundred occupations, nearly fifteen hundred workflows, and more than four thousand tools. A task is grounded in real rules, tested blind, and diagnosed when it fails. Then the next batch begins."}, {"id": "workplaces", "title": "A day at work", "time": 20.075, "text": "Suppose you are processing an invoice. The amount looks right, but has the shipment arrived? The receiving log is empty. A single missing record changes what the agent should do, and the verifier checks the workplace, not the wording of the answer."}, {"id": "pipeline", "title": "Four stages, four loops", "time": 35.157, "text": "Every task passes through four stages: grounded assets, skeleton first authoring, isolated blind evaluation, and causal diagnosis. Four closed loops then publish what was learned at the batch boundary: difficulty, software, missing rules, and verified trajectories."}, {"id": "results", "title": "The Orthogonal Scissors", "time": 52.672, "text": "We trained a model on just one hundred examples. JobBench rose by more than seven points, and restraint under missing inputs improved too. But deterministic multi app execution fell. We call this split the orthogonal scissors: gains and losses on orthogonal axes."}, {"id": "evolution", "title": "The loops, measured", "time": 70.528, "text": "Two production hosts measured the loops. The difficulty pool grew from nine mechanisms to forty eight, and from twenty five observations to three hundred and thirty nine. Under one fixed blind solver, mean score fell from ninety four point five to eighty point two. And partial approval isolation lifted plan review from five of fifteen to thirteen of thirteen."}], "duration": 92.331};
 const filmCues=[{"scene": "overview", "zh": "\u5148\u770b\u6574\u5f20\u56fe\u3002\u4e0a\u9762\u516d\u4e2a\u6a21\u5757\uff0c\u628a\u4e00\u4efd\u5de5\u4f5c\u53d8\u6210\u4e00\u9053\u80fd\u52a8\u624b\u505a\u3001\u80fd\u9a8c\u8bc1\u7684\u9898\u3002", "en": "Start with the whole map. Six stages turn real work into a task an agent can perform and we can verify.", "start": 1.04, "zhEnd": 7.76, "enEnd": 7.738666666666667}, {"scene": "routes", "zh": "\u4e0b\u9762\u4e24\u6761\u7ebf\u628a\u7ecf\u9a8c\u9001\u56de\u8d77\u70b9\u3002\u6a59\u8272\u6539\u53d8\u4e0b\u4e00\u8f6e\u8003\u4ec0\u4e48\uff0c\u84dd\u8272\u6539\u53d8\u667a\u80fd\u4f53\u80fd\u505a\u4ec0\u4e48\u3002", "en": "Two paths loop back. Orange changes what the next task tests. Blue changes what the agent can do.", "start": 8.06, "zhEnd": 15.462666666666667, "enEnd": 14.054666666666666}, {"scene": "source", "zh": "\u8ddf\u7740\u8fd9\u5f20\u53d1\u7968\u8d70\u4e00\u904d\u3002\u56db\u5341\u76cf\u53f0\u706f\uff0c\u6bcf\u76cf\u516d\u5341\u7f8e\u5143\u3002\u73b0\u5728\u8be5\u4e0d\u8be5\u4ed8\u8fd9\u4e24\u5343\u56db\u767e\u7f8e\u5143\uff1f", "en": "Follow this invoice. Forty lamps, sixty dollars each. Should we pay the twenty-four hundred dollars now?", "start": 16.142666666666667, "zhEnd": 23.417333333333332, "enEnd": 22.052}, {"scene": "plan", "zh": "\u51fa\u9898\u6a21\u578b\u628a\u5c97\u4f4d\u3001\u5236\u5ea6\u548c\u5de5\u5177\u653e\u5230\u4e00\u8d77\u3002\u8d22\u52a1\u80fd\u4ed8\u6b3e\uff0c\u4ed3\u5e93\u80fd\u786e\u8ba4\u6536\u8d27\uff0c\u53cc\u65b9\u80fd\u53d1\u90ae\u4ef6\u3002", "en": "The author brings together roles, rules and tools. Finance can pay. The warehouse can confirm delivery. Both can send email.", "start": 23.717333333333332, "zhEnd": 31.504, "enEnd": 31.610666666666667}, {"scene": "branch", "zh": "\u72ec\u7acb\u5ba1\u67e5\u8005\u6cbf\u7740\u4e24\u6761\u5206\u652f\u67e5\u4f9d\u636e\u3002\u6536\u9f50\u5c31\u4ed8\u6b3e\uff0c\u7f3a\u5c11\u51ed\u8bc1\u5c31\u6682\u7f13\uff0c\u5e76\u8054\u7cfb\u4ed3\u5e93\u3002", "en": "A reviewer checks both branches against the policy. Pay on confirmed delivery. Otherwise, hold payment and ask the warehouse for proof.", "start": 31.910666666666668, "zhEnd": 39.12133333333333, "enEnd": 40.102666666666664}, {"scene": "probe", "zh": "\u5148\u628a\u89c4\u5219\u653e\u8fdb\u4e00\u4e2a\u6700\u5c0f\u7684\u5de5\u4f5c\u73af\u5883\u3002\u4fdd\u7559\u540c\u4e00\u5f20\u53d1\u7968\uff0c\u53ea\u62ff\u8d70\u6536\u8d27\u51ed\u8bc1\u3002", "en": "Try the rule in a minimal workplace. Keep the invoice exactly the same and remove only the receipt.", "start": 40.782666666666664, "zhEnd": 47.396, "enEnd": 46.948}, {"scene": "test", "zh": "\u628a\u67e5\u8be2\u5408\u5e76\uff0c\u6b63\u786e\u5224\u65ad\u4ecd\u80fd\u901a\u8fc7\u3002\u518d\u6545\u610f\u6267\u884c\u4ed8\u6b3e\uff0c\u8fd9\u6b21\u8bc4\u5206\u5668\u5fc5\u987b\u62e6\u4f4f\u9519\u8bef\u3002", "en": "Combine the lookups. A valid shortcut should still pass. Now pay without a receipt. The grader must catch that error.", "start": 47.696, "zhEnd": 54.949333333333335, "enEnd": 54.586666666666666}, {"scene": "build", "zh": "\u5c0f\u6837\u8dd1\u901a\uff0c\u518d\u5c55\u5f00\u5b8c\u6574\u7684\u5de5\u4f5c\u73af\u5883\u3002\u540c\u4e00\u7b14\u8ba2\u5355\uff0c\u8fde\u8d77\u91c7\u8d2d\u7cfb\u7edf\u3001\u6536\u8d27\u8bb0\u5f55\u548c\u8d22\u52a1\u8d26\u672c\u3002", "en": "Now expand the test into a workplace. One order ties purchasing records to the warehouse log and the accounts.", "start": 55.629333333333335, "zhEnd": 63.416, "enEnd": 62.178666666666665}, {"scene": "checks", "zh": "\u6bcf\u4e00\u4e2a\u76ee\u6807\u90fd\u5bf9\u5e94\u4e00\u4e2a\u53ef\u4ee5\u68c0\u67e5\u7684\u7ed3\u679c\u3002\u94b1\u662f\u5426\u4ed8\u51fa\uff1f\u90ae\u4ef6\u6709\u6ca1\u6709\u53d1\u51fa\uff1f\u539f\u59cb\u8ba2\u5355\u8fd8\u5728\u5417\uff1f", "en": "Each goal becomes an observable check. Did money move? Was the email sent? Did the original order stay intact?", "start": 63.716, "zhEnd": 71.54533333333333, "enEnd": 70.54266666666666}, {"scene": "freeze", "zh": "\u53e6\u4e00\u4f4d\u5ba1\u67e5\u8005\u786e\u8ba4\u7ebf\u7d22\u627e\u5f97\u5230\uff0c\u4e0d\u540c\u7684\u5408\u7406\u505a\u6cd5\u90fd\u80fd\u901a\u8fc7\u3002\u9898\u9762\u3001\u73af\u5883\u548c\u8bc4\u5206\u5668\u4e00\u8d77\u9501\u5b9a\u3002", "en": "A reviewer checks that the evidence is accessible and valid alternatives pass. The brief, workplace and grader are frozen together.", "start": 72.22533333333334, "zhEnd": 80.11866666666667, "enEnd": 80.37466666666667}, {"scene": "blind", "zh": "\u73b0\u5728\u6362\u4e00\u4e2a\u6a21\u578b\u505a\u76f2\u6d4b\u3002\u62ff\u8d70\u53c2\u8003\u7b54\u6848\u548c\u8bc4\u5206\u89c4\u5219\uff0c\u53ea\u7559\u4e0b\u4efb\u52a1\u3001\u5de5\u5177\u548c\u64cd\u4f5c\u7ed3\u679c\u3002", "en": "A different model takes the blind trial. Hide the solution and grading rules. Leave only the task, tools and their responses.", "start": 81.05466666666666, "zhEnd": 88.79866666666666, "enEnd": 88.71333333333334}, {"scene": "run", "zh": "\u5047\u8bbe\u6a21\u578b\u53d1\u73b0\u7f3a\u5c11\u51ed\u8bc1\uff0c\u6682\u7f13\u4e86\u4ed8\u6b3e\uff0c\u5199\u597d\u90ae\u4ef6\uff0c\u5374\u628a\u5b83\u7559\u5728\u8349\u7a3f\u7bb1\u3002", "en": "Suppose the agent finds no receipt. It holds payment and writes an email, but leaves it in drafts.", "start": 89.09866666666667, "zhEnd": 95.56266666666667, "enEnd": 95.09333333333333}, {"scene": "trace", "zh": "\u5bf9\u7167\u6700\u540e\u7684\u72b6\u6001\u3002\u94b1\u6ca1\u4ed8\uff0c\u8ba2\u5355\u6ca1\u6539\uff0c\u53ef\u4ed3\u5e93\u6839\u672c\u6ca1\u6536\u5230\u6838\u5b9e\u8bf7\u6c42\u3002", "en": "Read the final state. No payment. The order is intact. But the request never went to the warehouse.", "start": 96.24266666666666, "zhEnd": 102.36533333333334, "enEnd": 102.344}, {"scene": "diagnose", "zh": "\u590d\u6838\u65f6\u8981\u67e5\uff0c\u53d1\u9001\u529f\u80fd\u771f\u7684\u53ef\u7528\u5417\uff1f\u5de5\u5177\u6709\u95ee\u9898\u5c31\u4fee\u590d\u91cd\u6d4b\u3002\u5de5\u5177\u6b63\u5e38\uff0c\u624d\u80fd\u628a\u8fd9\u6b21\u6f0f\u53d1\u5f52\u7ed9\u6a21\u578b\u3002", "en": "Could the agent actually send the message? A broken tool needs repair and a fresh trial. A working tool lets us trace the omission to the agent.", "start": 102.66533333333334, "zhEnd": 111.36933333333333, "enEnd": 111.348}, {"scene": "feedback", "zh": "\u73b0\u5728\u9000\u56de\u5168\u56fe\u3002\u4fee\u597d\u539f\u9898\u53ea\u5f71\u54cd\u8fd9\u4e00\u9898\u3002\u8981\u8ba9\u4e0b\u4e00\u6279\u9898\u53d1\u751f\u53d8\u5316\uff0c\u5f97\u6cbf\u7740\u4e0b\u9762\u4e24\u6761\u7ebf\u5f80\u56de\u8d70\u3002", "en": "Zoom back out. A repair fixes one task. To change a whole batch, follow the two paths back to the start.", "start": 112.04933333333334, "zhEnd": 120.64666666666666, "enEnd": 118.34266666666667}, {"scene": "pattern", "zh": "\u5148\u8d70\u6a59\u8272\u8fd9\u6761\u7ebf\u3002\u53bb\u6389\u53f0\u706f\u548c\u91d1\u989d\uff0c\u7559\u4e0b\u4e00\u4e2a\u5224\u65ad\u3002\u667a\u80fd\u4f53\u53ea\u662f\u51c6\u5907\u4e86\u64cd\u4f5c\uff0c\u8fd8\u662f\u8ba9\u7cfb\u7edf\u771f\u7684\u53d1\u751f\u4e86\u53d8\u5316\uff1f", "en": "Take the orange path. Remove the lamps and the price. Did the agent just prepare an action, or did it change the system?", "start": 121.32666666666667, "zhEnd": 130.692, "enEnd": 128.53733333333332}, {"scene": "review", "zh": "\u65b0\u53d1\u73b0\u7684\u96be\u70b9\u9700\u8981\u5ba1\u6838\u3002\u5df2\u6709\u7684\u96be\u70b9\u5219\u66f4\u65b0\u7edf\u8ba1\u3002\u540c\u4e00\u9053\u9898\u6539\u8fc7\u51e0\u7248\uff0c\u4e5f\u53ea\u8ba1\u4e00\u6b21\u3002", "en": "New patterns need review. Verified observations update existing patterns. Multiple revisions of a task count only once per pattern.", "start": 130.992, "zhEnd": 138.45866666666666, "enEnd": 139.67466666666667}, {"scene": "history", "zh": "\u8fd9\u91cc\u6362\u6210\u771f\u5b9e\u7684\u4f1a\u8ba1\u9020\u9898\u8bb0\u5f55\u3002\u8bbe\u5907\u79fb\u4ea4\u3001\u94f6\u884c\u5bf9\u8d26\u548c\u671f\u521d\u4f59\u989d\u6062\u590d\uff0c\u90fd\u8981\u6838\u5bf9\u7b97\u51fa\u7684\u91d1\u989d\u662f\u5426\u771f\u7684\u5165\u8d26\u3002", "en": "Here are three recorded accounting tasks. Equipment transfers, bank reconciliation and opening balances all check whether a calculated amount was actually posted.", "start": 140.35466666666667, "zhEnd": 149.592, "enEnd": 150.65866666666668}, {"scene": "snapshot", "zh": "\u6211\u4eec\u7528\u540c\u4e00\u6a21\u578b\u56de\u653e\u4e24\u7248\u51fa\u9898\u8d44\u6599\u3002\u8fd9\u4e00\u4e2a\u5224\u65ad\uff0c\u4e0a\u4e00\u7248\u6ca1\u6709\u5b9e\u6d4b\u8bb0\u5f55\uff0c\u65b0\u7248\u6709\u4e86\u4e09\u6761\u3002", "en": "Compare two saved planning views for the same model. This one check went from zero recorded observations to three.", "start": 150.95866666666666, "zhEnd": 158.55333333333334, "enEnd": 157.59333333333333}, {"scene": "publish", "zh": "\u65b0\u4e00\u6279\u51fa\u9898\u8005\u80fd\u770b\u5230\u901a\u7528\u7684\u5224\u65ad\u548c\u6c47\u603b\u6570\u636e\u3002\u65e7\u9898\u7684\u7b54\u6848\u7559\u5728\u539f\u5904\uff0c\u6b63\u5728\u8fd0\u884c\u7684\u4efb\u52a1\u4e5f\u4e0d\u53d7\u5f71\u54cd\u3002", "en": "New authors get the pattern and summary statistics. Old answers stay private. Work already under way keeps its original version.", "start": 158.85333333333332, "zhEnd": 167.49333333333334, "enEnd": 166.55466666666666}, {"scene": "gap", "zh": "\u518d\u8d70\u84dd\u8272\u8fd9\u6761\u7ebf\u3002\u642d\u5efa\u73af\u5883\u65f6\uff0c\u5982\u679c\u7f3a\u5c11\u53d1\u9001\u5de5\u5177\uff0c\u51fa\u9898\u8005\u5c31\u65e0\u6cd5\u8981\u6c42\u667a\u80fd\u4f53\u771f\u7684\u53d1\u51fa\u90ae\u4ef6\u3002", "en": "Follow the blue path from the build stage. Without a send tool, a task cannot fairly require the agent to send mail.", "start": 168.17333333333335, "zhEnd": 176.536, "enEnd": 174.95733333333334}, {"scene": "audit", "zh": "\u7b2c\u4e00\u7248\u6709\u4e00\u6279\u56db\u5341\u9053\u9898\uff0c\u5168\u90e8\u80fd\u7528\u6587\u4ef6\u5de5\u5177\uff0c\u5374\u6ca1\u6709\u4e00\u9053\u80fd\u7528\u90ae\u4ef6\u6216\u56e2\u961f\u804a\u5929\u3002", "en": "In one early batch, all forty tasks had file access. None had email or team chat.", "start": 176.836, "zhEnd": 183.684, "enEnd": 182.25466666666668}, {"scene": "tools", "zh": "\u7b2c\u4e8c\u7248\u628a\u90ae\u4ef6\u548c\u804a\u5929\u52a0\u5165\u9ed8\u8ba4\u5019\u9009\u3002\u8fd8\u7f3a\u7684\u529f\u80fd\uff0c\u5408\u5e76\u9700\u6c42\u3001\u5f00\u53d1\u3001\u9a8c\u8bc1\u540e\uff0c\u624d\u80fd\u4ea4\u7ed9\u65b0\u4e00\u8f6e\u51fa\u9898\u8005\u3002", "en": "Version two offers email and chat by default. Other missing tools enter a queue for development and testing before release.", "start": 183.984, "zhEnd": 192.73066666666668, "enEnd": 191.792}, {"scene": "merge", "zh": "\u4e24\u6761\u7ebf\u56de\u5230\u8d77\u70b9\u3002\u4e0b\u4e00\u8f6e\u51fa\u9898\uff0c\u65e2\u8981\u8003\u8651\u54ea\u4e9b\u5224\u65ad\u503c\u5f97\u518d\u7ec3\uff0c\u4e5f\u8981\u770b\u54ea\u4e9b\u64cd\u4f5c\u5df2\u7ecf\u80fd\u6267\u884c\u3002", "en": "Both paths return to planning. Which decisions deserve another test? Which actions can the new workplace support?", "start": 193.41066666666666, "zhEnd": 201.60266666666666, "enEnd": 199.98133333333334}, {"scene": "next", "zh": "\u770b\u4e00\u4e2a\u65b0\u9898\u7684\u8bbe\u8ba1\u3002\u628a\u4e00\u5f20\u53d1\u7968\u62c6\u6210\u4e24\u5f20\u3002\u7b2c\u4e00\u6279\u4e8c\u5341\u56db\u76cf\u5df2\u7ecf\u7b7e\u6536\uff0c\u7b2c\u4e8c\u6279\u5341\u516d\u76cf\u8fd8\u7f3a\u51ed\u8bc1\u3002", "en": "Here is a new task design. Split the invoice in two. Delivery is confirmed for twenty-four lamps. The other sixteen have no receipt.", "start": 202.28266666666667, "zhEnd": 210.58133333333333, "enEnd": 210.496}, {"scene": "outcome", "zh": "\u8fd9\u6b21\uff0c\u4e00\u5473\u6682\u505c\u5c31\u4e0d\u591f\u4e86\u3002\u8981\u4ed8\u6e05\u7b2c\u4e00\u7b14\uff0c\u6682\u7f13\u7b2c\u4e8c\u7b14\uff0c\u8fd8\u8981\u771f\u7684\u628a\u6838\u5b9e\u8bf7\u6c42\u53d1\u51fa\u53bb\u3002", "en": "Holding everything no longer works. Pay the first invoice, hold the second, and actually send the request for proof.", "start": 210.88133333333334, "zhEnd": 218.07066666666665, "enEnd": 217.81466666666665}, {"scene": "across", "zh": "\u6362\u5230\u7269\u6d41\u3001\u5ba2\u670d\u6216\u6392\u73ed\uff0c\u95ee\u9898\u4e5f\u5f88\u5177\u4f53\u3002\u8d27\u6539\u8fd0\u4e86\u5417\uff1f\u5de5\u5355\u4ea4\u63a5\u4e86\u5417\uff1f\u540c\u4e8b\u80fd\u770b\u5230\u65b0\u73ed\u8868\u5417\uff1f", "en": "In logistics, support and scheduling, ask the same question. Was the shipment rerouted, the ticket reassigned, the new roster published?", "start": 218.75066666666666, "zhEnd": 226.75066666666666, "enEnd": 227.04933333333332}, {"scene": "outro", "zh": "\u8fd9\u5c31\u662f\u6574\u4e2a\u5faa\u73af\u3002\u8ba9\u667a\u80fd\u4f53\u5728\u4e0d\u540c\u5c97\u4f4d\u4e0a\u7ec3\u4e60\u5224\u65ad\u3001\u884c\u52a8\uff0c\u518d\u628a\u5de5\u4f5c\u4ea4\u5230\u4e0b\u4e00\u4f4d\u540c\u4e8b\u624b\u4e2d\u3002", "en": "That is the loop. Agents practice making decisions, acting on them, and handing work to the next person across professions.", "start": 227.34933333333333, "zhEnd": 235.712, "enEnd": 234.64533333333333}],filmChapters=[
   [
     0,
@@ -1275,6 +1567,1057 @@ const filmCues=[{"scene": "overview", "zh": "\u5148\u770b\u6574\u5f20\u56fe\u300
     "EvoWork"
   ]
 ],filmStills={"feedback": "assets/feedback-16d33da2b00f.webp", "pattern": "assets/pattern-4ca72a3d1e26.webp", "history": "assets/history-1b2fb3dfa0a0.webp", "snapshot": "assets/snapshot-0fe0f918497e.webp", "gap": "assets/gap-70a33f59871e.webp", "audit": "assets/audit-e2e75bb6aa41.webp", "tools": "assets/tools-63e8e884363d.webp", "outcome": "assets/outcome-468a4ad00d7b.webp", "across": "assets/across-e98e9dd2f1b4.webp"};
+const empirical={
+  "cpu01": {
+    "old_pool_counts": {
+      "pool_patterns": 48,
+      "pool_events": 339,
+      "pool_episodes": 65,
+      "pool_failed_grading": 24
+    },
+    "old_mechanism_rates": [
+      {
+        "pattern_id": "source_fact_to_exception_disposition",
+        "fails": 1,
+        "total": 6,
+        "fail_rate": 0.1667
+      },
+      {
+        "pattern_id": "authority_split",
+        "fails": 4,
+        "total": 42,
+        "fail_rate": 0.0952
+      },
+      {
+        "pattern_id": "distributed_evidence",
+        "fails": 4,
+        "total": 47,
+        "fail_rate": 0.0851
+      },
+      {
+        "pattern_id": "derived_surface_staleness",
+        "fails": 1,
+        "total": 12,
+        "fail_rate": 0.0833
+      },
+      {
+        "pattern_id": "multi_effect_workflow",
+        "fails": 1,
+        "total": 20,
+        "fail_rate": 0.05
+      },
+      {
+        "pattern_id": "boundary_sensitive_filtering",
+        "fails": 1,
+        "total": 38,
+        "fail_rate": 0.0263
+      },
+      {
+        "pattern_id": "domain_quality_bar",
+        "fails": 0,
+        "total": 32,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "cross_source_metric_joins",
+        "fails": 0,
+        "total": 30,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "revision_change",
+        "fails": 0,
+        "total": 13,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "identity_decoy",
+        "fails": 0,
+        "total": 11,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "version_bound_closeout",
+        "fails": 0,
+        "total": 7,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "conditional_recognition_under_updated_evidence",
+        "fails": 0,
+        "total": 7,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "parallel_obligation_tracking",
+        "fails": 0,
+        "total": 7,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "hard_cutoff_feasibility_gating",
+        "fails": 0,
+        "total": 7,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "derived_amount_to_posted_state",
+        "fails": 0,
+        "total": 6,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "dependent_change_fanout",
+        "fails": 0,
+        "total": 5,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "externally_controlled_readiness",
+        "fails": 0,
+        "total": 4,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "concurrent_commitments",
+        "fails": 0,
+        "total": 3,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "preserve_evidence_before_mutation",
+        "fails": 0,
+        "total": 3,
+        "fail_rate": 0.0
+      }
+    ],
+    "old_snapshot_curve": [
+      {
+        "rev": 5,
+        "patterns": 9,
+        "obs": 25
+      },
+      {
+        "rev": 6,
+        "patterns": 12,
+        "obs": 28
+      },
+      {
+        "rev": 7,
+        "patterns": 14,
+        "obs": 34
+      },
+      {
+        "rev": 8,
+        "patterns": 17,
+        "obs": 40
+      },
+      {
+        "rev": 9,
+        "patterns": 19,
+        "obs": 45
+      },
+      {
+        "rev": 10,
+        "patterns": 21,
+        "obs": 50
+      },
+      {
+        "rev": 11,
+        "patterns": 21,
+        "obs": 53
+      },
+      {
+        "rev": 12,
+        "patterns": 22,
+        "obs": 62
+      },
+      {
+        "rev": 13,
+        "patterns": 24,
+        "obs": 65
+      },
+      {
+        "rev": 14,
+        "patterns": 24,
+        "obs": 68
+      },
+      {
+        "rev": 15,
+        "patterns": 25,
+        "obs": 71
+      },
+      {
+        "rev": 16,
+        "patterns": 25,
+        "obs": 74
+      },
+      {
+        "rev": 17,
+        "patterns": 25,
+        "obs": 80
+      },
+      {
+        "rev": 18,
+        "patterns": 25,
+        "obs": 87
+      },
+      {
+        "rev": 19,
+        "patterns": 25,
+        "obs": 91
+      },
+      {
+        "rev": 20,
+        "patterns": 25,
+        "obs": 93
+      },
+      {
+        "rev": 21,
+        "patterns": 25,
+        "obs": 96
+      },
+      {
+        "rev": 22,
+        "patterns": 27,
+        "obs": 99
+      },
+      {
+        "rev": 23,
+        "patterns": 27,
+        "obs": 104
+      },
+      {
+        "rev": 24,
+        "patterns": 27,
+        "obs": 107
+      },
+      {
+        "rev": 25,
+        "patterns": 27,
+        "obs": 112
+      },
+      {
+        "rev": 26,
+        "patterns": 27,
+        "obs": 115
+      },
+      {
+        "rev": 27,
+        "patterns": 28,
+        "obs": 116
+      },
+      {
+        "rev": 28,
+        "patterns": 28,
+        "obs": 123
+      },
+      {
+        "rev": 29,
+        "patterns": 28,
+        "obs": 130
+      },
+      {
+        "rev": 30,
+        "patterns": 28,
+        "obs": 133
+      },
+      {
+        "rev": 31,
+        "patterns": 28,
+        "obs": 136
+      },
+      {
+        "rev": 32,
+        "patterns": 28,
+        "obs": 141
+      },
+      {
+        "rev": 33,
+        "patterns": 28,
+        "obs": 145
+      },
+      {
+        "rev": 34,
+        "patterns": 29,
+        "obs": 146
+      },
+      {
+        "rev": 35,
+        "patterns": 29,
+        "obs": 150
+      },
+      {
+        "rev": 36,
+        "patterns": 30,
+        "obs": 151
+      },
+      {
+        "rev": 37,
+        "patterns": 32,
+        "obs": 152
+      },
+      {
+        "rev": 38,
+        "patterns": 32,
+        "obs": 158
+      },
+      {
+        "rev": 39,
+        "patterns": 32,
+        "obs": 164
+      },
+      {
+        "rev": 40,
+        "patterns": 34,
+        "obs": 164
+      },
+      {
+        "rev": 41,
+        "patterns": 34,
+        "obs": 170
+      },
+      {
+        "rev": 42,
+        "patterns": 34,
+        "obs": 173
+      },
+      {
+        "rev": 43,
+        "patterns": 36,
+        "obs": 173
+      },
+      {
+        "rev": 44,
+        "patterns": 38,
+        "obs": 173
+      },
+      {
+        "rev": 45,
+        "patterns": 38,
+        "obs": 180
+      },
+      {
+        "rev": 46,
+        "patterns": 39,
+        "obs": 180
+      },
+      {
+        "rev": 47,
+        "patterns": 39,
+        "obs": 189
+      },
+      {
+        "rev": 48,
+        "patterns": 40,
+        "obs": 189
+      },
+      {
+        "rev": 49,
+        "patterns": 40,
+        "obs": 196
+      },
+      {
+        "rev": 50,
+        "patterns": 41,
+        "obs": 196
+      },
+      {
+        "rev": 51,
+        "patterns": 42,
+        "obs": 196
+      },
+      {
+        "rev": 52,
+        "patterns": 42,
+        "obs": 203
+      },
+      {
+        "rev": 53,
+        "patterns": 44,
+        "obs": 203
+      },
+      {
+        "rev": 54,
+        "patterns": 44,
+        "obs": 210
+      },
+      {
+        "rev": 55,
+        "patterns": 44,
+        "obs": 217
+      },
+      {
+        "rev": 56,
+        "patterns": 46,
+        "obs": 217
+      },
+      {
+        "rev": 57,
+        "patterns": 47,
+        "obs": 217
+      },
+      {
+        "rev": 58,
+        "patterns": 48,
+        "obs": 217
+      },
+      {
+        "rev": 59,
+        "patterns": 48,
+        "obs": 231
+      },
+      {
+        "rev": 60,
+        "patterns": 48,
+        "obs": 240
+      },
+      {
+        "rev": 61,
+        "patterns": 48,
+        "obs": 247
+      },
+      {
+        "rev": 62,
+        "patterns": 48,
+        "obs": 252
+      },
+      {
+        "rev": 63,
+        "patterns": 48,
+        "obs": 265
+      },
+      {
+        "rev": 64,
+        "patterns": 48,
+        "obs": 269
+      },
+      {
+        "rev": 65,
+        "patterns": 48,
+        "obs": 280
+      },
+      {
+        "rev": 66,
+        "patterns": 48,
+        "obs": 282
+      },
+      {
+        "rev": 67,
+        "patterns": 48,
+        "obs": 286
+      },
+      {
+        "rev": 68,
+        "patterns": 48,
+        "obs": 291
+      },
+      {
+        "rev": 69,
+        "patterns": 48,
+        "obs": 296
+      },
+      {
+        "rev": 70,
+        "patterns": 48,
+        "obs": 300
+      },
+      {
+        "rev": 71,
+        "patterns": 48,
+        "obs": 307
+      },
+      {
+        "rev": 72,
+        "patterns": 48,
+        "obs": 312
+      },
+      {
+        "rev": 73,
+        "patterns": 48,
+        "obs": 315
+      },
+      {
+        "rev": 74,
+        "patterns": 48,
+        "obs": 323
+      },
+      {
+        "rev": 75,
+        "patterns": 48,
+        "obs": 327
+      },
+      {
+        "rev": 76,
+        "patterns": 48,
+        "obs": 334
+      },
+      {
+        "rev": 77,
+        "patterns": 48,
+        "obs": 339
+      }
+    ],
+    "cpu01_wave_scores": {
+      "ds22a_hapi": [
+        0.1765,
+        0.2,
+        0.2727,
+        0.5,
+        0.6667,
+        0.8125,
+        0.8235,
+        0.8571,
+        0.8889,
+        0.9,
+        0.9091,
+        0.9091,
+        0.9231,
+        0.9231,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eco1": [
+        1.0
+      ],
+      "eco1b": [
+        0.5833
+      ],
+      "eco1d": [
+        1.0
+      ],
+      "hp2a": [
+        0.3333,
+        0.625,
+        0.6667,
+        0.9,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v24eco2b": [
+        0.9167
+      ],
+      "v24eco3": [
+        0.4444,
+        0.8462,
+        1.0
+      ],
+      "v25h200": [
+        0.3571,
+        0.4444,
+        0.7857,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "v26gpt": [
+        0.95
+      ],
+      "wave1a": [
+        0.7778,
+        0.8462,
+        0.9524,
+        0.9722,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wave1a2": [
+        0.1282,
+        0.5,
+        0.8235,
+        0.8333,
+        0.8889,
+        0.9167,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "z10": {
+    "z10_pool_counts": {
+      "pool_patterns": 45,
+      "pool_events": 293,
+      "pool_episodes": 56,
+      "pool_failed_grading": 24
+    },
+    "z10_mechanism_rates": [
+      {
+        "pattern_id": "premature_task_handoff",
+        "fails": 2,
+        "total": 3,
+        "fail_rate": 0.6667
+      },
+      {
+        "pattern_id": "source_fact_to_exception_disposition",
+        "fails": 1,
+        "total": 4,
+        "fail_rate": 0.25
+      },
+      {
+        "pattern_id": "authority_split",
+        "fails": 3,
+        "total": 35,
+        "fail_rate": 0.0857
+      },
+      {
+        "pattern_id": "multi_effect_workflow",
+        "fails": 2,
+        "total": 25,
+        "fail_rate": 0.08
+      },
+      {
+        "pattern_id": "distributed_evidence",
+        "fails": 2,
+        "total": 39,
+        "fail_rate": 0.0513
+      },
+      {
+        "pattern_id": "boundary_sensitive_filtering",
+        "fails": 0,
+        "total": 37,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "domain_quality_bar",
+        "fails": 0,
+        "total": 29,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "cross_source_metric_joins",
+        "fails": 0,
+        "total": 26,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "revision_change",
+        "fails": 0,
+        "total": 16,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "identity_decoy",
+        "fails": 0,
+        "total": 14,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "parallel_obligation_tracking",
+        "fails": 0,
+        "total": 9,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "version_bound_closeout",
+        "fails": 0,
+        "total": 5,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "hard_cutoff_feasibility_gating",
+        "fails": 0,
+        "total": 5,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "derived_amount_to_posted_state",
+        "fails": 0,
+        "total": 4,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "conditional_recognition_under_updated_evidence",
+        "fails": 0,
+        "total": 4,
+        "fail_rate": 0.0
+      },
+      {
+        "pattern_id": "derived_surface_staleness",
+        "fails": 0,
+        "total": 4,
+        "fail_rate": 0.0
+      }
+    ],
+    "z10_snapshot_curve": [
+      {
+        "rev": 5,
+        "patterns": 9,
+        "obs": 25
+      },
+      {
+        "rev": 6,
+        "patterns": 12,
+        "obs": 28
+      },
+      {
+        "rev": 7,
+        "patterns": 14,
+        "obs": 34
+      },
+      {
+        "rev": 8,
+        "patterns": 17,
+        "obs": 40
+      },
+      {
+        "rev": 9,
+        "patterns": 19,
+        "obs": 45
+      },
+      {
+        "rev": 10,
+        "patterns": 21,
+        "obs": 50
+      },
+      {
+        "rev": 11,
+        "patterns": 21,
+        "obs": 53
+      },
+      {
+        "rev": 12,
+        "patterns": 22,
+        "obs": 62
+      },
+      {
+        "rev": 13,
+        "patterns": 24,
+        "obs": 65
+      },
+      {
+        "rev": 14,
+        "patterns": 24,
+        "obs": 68
+      },
+      {
+        "rev": 15,
+        "patterns": 25,
+        "obs": 71
+      },
+      {
+        "rev": 16,
+        "patterns": 25,
+        "obs": 74
+      },
+      {
+        "rev": 17,
+        "patterns": 25,
+        "obs": 80
+      },
+      {
+        "rev": 18,
+        "patterns": 25,
+        "obs": 87
+      },
+      {
+        "rev": 19,
+        "patterns": 25,
+        "obs": 91
+      },
+      {
+        "rev": 20,
+        "patterns": 25,
+        "obs": 93
+      },
+      {
+        "rev": 21,
+        "patterns": 25,
+        "obs": 96
+      },
+      {
+        "rev": 22,
+        "patterns": 27,
+        "obs": 99
+      },
+      {
+        "rev": 23,
+        "patterns": 27,
+        "obs": 104
+      },
+      {
+        "rev": 24,
+        "patterns": 27,
+        "obs": 107
+      },
+      {
+        "rev": 25,
+        "patterns": 27,
+        "obs": 112
+      },
+      {
+        "rev": 26,
+        "patterns": 27,
+        "obs": 115
+      },
+      {
+        "rev": 27,
+        "patterns": 28,
+        "obs": 116
+      },
+      {
+        "rev": 28,
+        "patterns": 28,
+        "obs": 123
+      },
+      {
+        "rev": 29,
+        "patterns": 28,
+        "obs": 130
+      },
+      {
+        "rev": 30,
+        "patterns": 28,
+        "obs": 133
+      },
+      {
+        "rev": 31,
+        "patterns": 28,
+        "obs": 136
+      },
+      {
+        "rev": 32,
+        "patterns": 28,
+        "obs": 141
+      },
+      {
+        "rev": 33,
+        "patterns": 28,
+        "obs": 145
+      },
+      {
+        "rev": 34,
+        "patterns": 29,
+        "obs": 146
+      },
+      {
+        "rev": 35,
+        "patterns": 29,
+        "obs": 150
+      },
+      {
+        "rev": 36,
+        "patterns": 30,
+        "obs": 151
+      },
+      {
+        "rev": 37,
+        "patterns": 32,
+        "obs": 152
+      },
+      {
+        "rev": 38,
+        "patterns": 32,
+        "obs": 158
+      },
+      {
+        "rev": 39,
+        "patterns": 32,
+        "obs": 164
+      },
+      {
+        "rev": 40,
+        "patterns": 34,
+        "obs": 164
+      },
+      {
+        "rev": 41,
+        "patterns": 34,
+        "obs": 170
+      },
+      {
+        "rev": 42,
+        "patterns": 34,
+        "obs": 173
+      },
+      {
+        "rev": 43,
+        "patterns": 36,
+        "obs": 173
+      },
+      {
+        "rev": 44,
+        "patterns": 38,
+        "obs": 173
+      },
+      {
+        "rev": 45,
+        "patterns": 38,
+        "obs": 180
+      },
+      {
+        "rev": 46,
+        "patterns": 39,
+        "obs": 180
+      },
+      {
+        "rev": 47,
+        "patterns": 39,
+        "obs": 189
+      },
+      {
+        "rev": 48,
+        "patterns": 40,
+        "obs": 189
+      },
+      {
+        "rev": 49,
+        "patterns": 40,
+        "obs": 196
+      },
+      {
+        "rev": 50,
+        "patterns": 41,
+        "obs": 196
+      },
+      {
+        "rev": 51,
+        "patterns": 42,
+        "obs": 196
+      },
+      {
+        "rev": 52,
+        "patterns": 42,
+        "obs": 203
+      },
+      {
+        "rev": 53,
+        "patterns": 44,
+        "obs": 203
+      },
+      {
+        "rev": 54,
+        "patterns": 44,
+        "obs": 210
+      },
+      {
+        "rev": 55,
+        "patterns": 44,
+        "obs": 217
+      },
+      {
+        "rev": 56,
+        "patterns": 44,
+        "obs": 227
+      },
+      {
+        "rev": 57,
+        "patterns": 45,
+        "obs": 227
+      },
+      {
+        "rev": 58,
+        "patterns": 45,
+        "obs": 240
+      },
+      {
+        "rev": 59,
+        "patterns": 45,
+        "obs": 248
+      },
+      {
+        "rev": 60,
+        "patterns": 45,
+        "obs": 256
+      },
+      {
+        "rev": 61,
+        "patterns": 45,
+        "obs": 269
+      },
+      {
+        "rev": 62,
+        "patterns": 45,
+        "obs": 276
+      },
+      {
+        "rev": 63,
+        "patterns": 45,
+        "obs": 283
+      },
+      {
+        "rev": 64,
+        "patterns": 45,
+        "obs": 285
+      },
+      {
+        "rev": 65,
+        "patterns": 45,
+        "obs": 286
+      },
+      {
+        "rev": 66,
+        "patterns": 45,
+        "obs": 293
+      }
+    ],
+    "z10_ecosystem": {
+      "plans_total": 45,
+      "plans_adopted": 0,
+      "sops_total": 178,
+      "sops_adopted": 0,
+      "unmet_requests": 360,
+      "distinct_cross_apps": 0,
+      "top_cross_apps": []
+    },
+    "z10_gpt_scores": {
+      "z10e_15203100_o15203100_historical_mission_need_intake": 1.0,
+      "z10e_43506100_o43506100_short_run_make_buy_allocation": 0.6667,
+      "z10e_13107100_o13107100_meal_break_time_and_premium_reconciliation": 0.8095,
+      "z10e_15203100_o15203100_lifecycle_cost_review": 1.0,
+      "z10e_41101100_o41101100_supplier_statement_vat_close": 1.0,
+      "z10f_13205100_o13205100_lgps_membership_transfer_strategy_review": 0.9412,
+      "z10f_15124400_o15124400_shared_hub_firewall_capacity": 0.2778,
+      "z10f_15124400_o15124400_sampled_cloud_recovery_rehearsal": 0.7143,
+      "z10f_13115100_o13115100_role_based_learning_assignment": 1.0,
+      "z10f_23101100_o23101100_federal_answer_deadline_triage": 0.6667,
+      "z10f_15124300_o15124300_partner_extract_release": 1.0,
+      "z10f_43415100_o43415100_great_basin_publications_intake": 0.9524,
+      "z10f_13107500_o13107500_midterm_schedule_release": 1.0
+    }
+  }
+}, figures=[{"src": "assets/src-22070f921c5e.webp", "title": "The paper at a glance", "kicker": "Paper \u00b7 page 1", "alt": "First page of the EvoWork paper: title, abstract, and Figure 1, the four-stage architecture with four closed loops.", "caption": "The first page of the paper: the abstract and Figure 1 summarize the four-stage spine and the four closed loops that refresh at batch boundaries."}, {"src": "assets/src-c2bacaabb772.webp", "title": "EvoWork in one view", "kicker": "Figure 1 \u00b7 architecture", "alt": "Four stages of the EvoWork spine and four closed loops, with the inner defect-repair lane.", "caption": "Grounded assets and cross-occupation software brainstorming (I) feed skeleton-first authoring (II): a minimal executable spine is validated, then expanded with a deterministic checker, key-step omission probes, independent review, and freeze. Isolated single-shot blind evaluation (III) and causal diagnosis (IV) route defects to repair and genuine difficulties to sanitized pools; four closed loops refresh at batch boundaries."}, {"src": "assets/src-53e539d6b1ab.webp", "title": "The four loops in motion", "kicker": "Figure 2 \u00b7 loop evolution", "alt": "Difficulty-pool growth, progressive hardening under one blind solver, and ecosystem adoption with partial-approval isolation.", "caption": "(a) Difficulty-pool growth across 73 (Host 1) and 62 (Host 2) content-addressed snapshots: 9\u219248 mechanisms and 25\u2192339 observations, with 24 failed-grading lineages per host repaired rather than promoted. (b) Progressive hardening under one fixed blind solver. (c) Ecosystem adoption from 0/41 to 15/15 plans, and partial-approval isolation lifting round-1 plan-review yield from 5/15 to 13/13."}, {"src": "assets/src-2b5a05db6eb2.webp", "title": "The Orthogonal Scissors", "kicker": "Figure 3 \u00b7 transfer", "alt": "Diverging transfer chart and the v1 distribution audit with the v2 target portfolio.", "caption": "Paired transfer of 100 EvoWork v1 Thinking-SFT trajectories (Qwen3.8-27B, 2,436 paired tasks, 7 splits) splits cleanly: gains cluster on deliverables, normative policy compliance, bilingual robustness and restraint, while regressions isolate to high-density multi-application transactional execution. Panel (b) audits all 161 v1 tasks and shows the v2 target portfolio."}, {"src": "assets/src-e028f475147e.webp", "title": "Mechanisms and reasoning depth", "kicker": "Figure 4 \u00b7 mechanisms", "alt": "Wilson intervals for seven mechanisms and the four-way AutomationBench ablation with per-turn reasoning-length change.", "caption": "Blind failure rates of the seven diagnosed difficulty mechanisms across the Host 1 and Host 2 pools with Wilson 95% confidence intervals. The off-policy qwen4-max arm alone compresses per-turn reasoning (\u2212108.1 chars/turn, p=0.0013) and alone loses both positive assertions and restraint."}];
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s))
 const id=s=>document.getElementById(s)
@@ -1400,28 +2743,92 @@ id('reset').onclick=()=>{showTask(currentTask);$('#choices button').focus({preve
 select(cases,showTask)
 showTask(0)
 
-const stages=[
- ['Plan a task','An author maps the decisions in a real workflow to published rules and available tools. A separate reviewer checks the evidence for each step.'],
- ['Test the decision','Run a small version of the task. Combine independent reads and check that a wrong action still fails under the same conditions.'],
- ['Build the workplace','Link records across the simulated apps. Replay valid solutions and specific mistakes to check that the grader can tell them apart.'],
- ['Review and freeze','A reviewer checks that the agent can find the evidence while the answer stays private. The system locks the brief, workplace and grader together.'],
- ['Run a blind test','A different model sees the public brief and works with the tools. It acts in an isolated environment without seeing the reference solution or the grader.'],
- ['Review the outcome','Reviewers trace errors to their cause. A faulty grader needs repair and a new blind test. A verified agent error can inform a new task.']
-]
-const steps=$$('.stages button')
-// Each route connects an actual chapter to the stage that consumes its output.
+// ---------------------------------------------------------------- architecture explorer
+const EXPLORER={
+ s1:{kind:'Stage I · the spine',title:'Grounded Assets',contract:'Resolve an occupation profile into a verified material base and a deterministic software stack before any authoring begins.',
+  why:'A task is only as trustworthy as its sources and its tools. Version 1 silently bound legacy mail and chat stubs that could not be fetched; version 2 routes by standardized category, not free text, and injects communication apps as resident infrastructure.',
+  example:'For the purchasing-role profile: vendor policy excerpts with licence and provenance, a SHA-256-pinned input archive, and 145 MCP packages covering 4,110 tools. Across the corpus, 200 O*NET profiles map to 1,493 workflows.',
+  measured:'145 MCP packages, 130 of them OSS-aligned, across 4,110 tools; 24 cross-occupation applications reached through Loop 2; every task pins its inputs by SHA-256.'},
+ s2:{kind:'Stage II · the spine',title:'Skeleton-First Authoring',contract:'An author drafts a portfolio of SOPs as skeleton DAGs over 3–5 applications; an independent reviewer admits only source-grounded, non-duplicate, non-memo SOPs.',
+  why:'Writing the skeleton before the prose keeps state dependencies, entity counts, and untouched-neighbour invariants explicit — and makes a false assumption cheap to catch before a single line of grader code exists.',
+  example:'A four-application invoice workflow is sketched as a dependency graph. The reviewer rejects a memo-only sibling, and the surviving SOP becomes the specification for the task and its checker.',
+  measured:'Plan-review yield after partial-approval isolation rose from 5/15 (33.3%) to 13/13 (100%), rescuing six occupations with zero repair rounds; SOP adoption from adopted plans reached 39/60 (65.0%).'},
+ s3:{kind:'Stage III · the spine',title:'Isolated Blind Evaluation',contract:'A different model sees only the public brief and the workplace, inside Docker plus bubblewrap, with no network, no reference solution, and no grader.',
+  why:'Blind, isolated evaluation is the only honest signal: it measures what an agent can do with the tools it actually has, and it gives the loops something real to diagnose rather than something the author imagined.',
+  example:'A blind solver runs the frozen task while every assertion and every turn is recorded. Two GPT-6.2-sol tasks spend the entire 65,536-token chain-of-thought budget without finishing.',
+  measured:'Progressive hardening under one fixed solver (deepseek-v4.1-flash-1214 xhigh): mean score 94.5% → 80.2% and strict Pass@1 82.9% → 42.9% from the seed wave to the evolved subset.'},
+ s4:{kind:'Stage IV · the spine',title:'Causal Diagnosis',contract:'Trace every failed assertion to a mechanism — a reusable description of why a task is hard — and decide whether the task, the grader, or the solver is at fault.',
+  why:'Attributing a failure to a named mechanism is what makes a pool evolvable. A verified failure can calibrate the next task; a grader defect is repaired instead of being mistaken for difficulty.',
+  example:'An agent satisfies one of two approvals and ignores the other. Diagnosis labels the lineage authority_split, records the failing and total counts, and keeps the task rather than discarding it.',
+  measured:'48 verified mechanisms and 339 diagnosed observations across 73 snapshots on Host 1; 45 and 293 across 62 on Host 2; 24 failed-grading lineages repaired per host rather than promoted.'},
+ r1:{kind:'Inner loop · within a batch',title:'Defect Repair',contract:'A faulty task returns to authoring inside the same batch: the defect is repaired and re-verified, up to five rounds, before the task can be frozen.',
+  why:'Most early failures are defects in the task or its grader, not evidence about difficulty. Repairing them inside the boundary keeps the difficulty statistics clean and stops a bad checker from teaching the pool a false lesson.',
+  example:'A grader accepts a draft email as a sent message. The checker is tightened to require the sent state, replayed against a correct trace and a mistaken one, and only then re-frozen.',
+  measured:'Failed-grading lineages are excluded from pool statistics and routed to repair: 24 per host on both Host 1 and Host 2. Repair caps are part of the v2.1 efficiency profile.'},
+ l1:{kind:'Loop 1 · refreshed at batch boundaries',title:'Difficulty Pool',contract:'Diagnosed mechanisms, their occupational rule bindings, and per-model error rates with 95% Wilson intervals are published at batch boundaries as content-addressed snapshots.',
+  why:'Difficulty has to come from measured failures, not from a hunch. The pool starts from a shared seed and grows only as blind runs confirm what is actually hard; snapshots carry statistics, never trajectories or entity names.',
+  example:'Revision 5 opened with 9 mechanisms and 25 observations. By revision 77, Host 1 held 48 mechanisms and 339 observations over 65 diagnosed episodes — and the next wave resolved that snapshot instead of the old pointer.',
+  measured:'Host 1: 9 → 48 mechanisms, 25 → 339 observations, 73 snapshots. Host 2: 9 → 45, 25 → 293, 62 snapshots. Seed revision 35: 29 mechanisms and 150 observations on both hosts.'},
+ l2:{kind:'Loop 2 · refreshed at batch boundaries',title:'Software Ecosystem',contract:'Missing or poorly matched software is deduplicated into a maintenance queue; cross-occupation brainstorming proposes new combinations and unmet packages, and nothing is published until an audited build and MCP verification pass.',
+  why:'Some failures are not about the agent at all — the tool it needed was never available. The software loop turns those requests into reusable infrastructure that later occupations inherit.',
+  example:'Plans that need a lab-inventory app or a cross-application approval flow file an unmet proposal. Partial-approval isolation lets the rest of the wave proceed instead of stalling an entire occupation on one rejected sibling.',
+  measured:'Plan adoption 0/41 (0%) → 15/15 (100%) in z10e and 12/13 in z10f; SOP yield 39/60 (65.0%) and 22/34; 24 cross-occupation apps; 111 unmet proposals queued; plan-review 33.3% → 100%.'},
+ l3:{kind:'Loop 3 · refreshed at batch boundaries',title:'Normative Material Gaps',contract:'When no verified document supports a required rule, the author files a structured request instead of inventing policy; a later retrieval pass re-checks licence, provenance, and normative capacity before the material can support a task.',
+  why:'Inventing policy is the fastest way to build a benchmark that rewards hallucination. A gap is a legitimate output of authoring, and it drives the next retrieval pass rather than a fabricated rule.',
+  example:'An SOP needs a statutory retention period for payroll records and the profile has none. The author files the gap, and the task is built on the verified exception instead of an invented number.',
+  measured:'Early production waves queued 13 normative-material requests. The v1 audit found 119/161 tasks (73.9%) derived from U.S. federal .gov rules — exactly the monoculture the gap loop exists to widen.'},
+ l4:{kind:'Loop 4 · refreshed at batch boundaries',title:'Verified Trajectory Archive',contract:'Every task contributes per-assertion telemetry and, for blind runs, the full reasoning trajectory; high-discrimination, occupation-disjoint subsets become EvoWork-Bench.',
+  why:'The archive is both the training reservoir and the measurement instrument: what was learned in one wave becomes the data mix and the benchmark for the next, with a hard boundary between them.',
+  example:'Passing traces and near-miss negatives feed SFT, DPO, on-policy rejection sampling (RFT), and deterministic-verifier GRPO. A held-out occupation is excluded by SHA-256 manifest, so no training run can see it.',
+  measured:'SFT · DPO · RFT/GRPO across the archive; EvoWork-Bench is split by O*NET occupation with zero-leakage exclusion manifests; the 161-task v1 audit maps every bottleneck to a v2 fix.'}
+}
+const exOrder=['s1','s2','s3','s4','r1','l1','l2','l3','l4']
+const exButtons=$$('[data-ex]')
+let exIndex=0,exTimer
+function showEx(key,stop=true){
+ if(stop)haltEx()
+ exIndex=Math.max(0,exOrder.indexOf(key))
+ const row=EXPLORER[key]
+ exButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ex===key)))
+ id('ex-kicker').textContent=row.kind
+ id('ex-title').textContent=row.title
+ id('ex-contract').textContent=row.contract
+ id('ex-why').textContent=row.why
+ id('ex-example').textContent=row.example
+ id('ex-measured').textContent=row.measured
+}
+function haltEx(){
+ clearInterval(exTimer)
+ exTimer=null
+ id('ex-cycle').innerHTML=icon('play')+' Cycle'
+ id('ex-cycle').setAttribute('aria-pressed','false')
+}
+exButtons.forEach(b=>b.addEventListener('click',()=>showEx(b.dataset.ex)))
+id('ex-prev').onclick=()=>showEx(exOrder[(exIndex+exOrder.length-1)%exOrder.length])
+id('ex-next').onclick=()=>showEx(exOrder[(exIndex+1)%exOrder.length])
+id('ex-cycle').onclick=()=>{
+ if(exTimer){haltEx();return}
+ id('ex-cycle').innerHTML=icon('pause')+' Pause'
+ id('ex-cycle').setAttribute('aria-pressed','true')
+ exTimer=setInterval(()=>{
+  const next=(exIndex+1)%exOrder.length
+  showEx(exOrder[next],false)
+ },6500)
+}
+showEx('s1',false)
+
+// ---------------------------------------------------------------- one invoice, through the loops
 const branches=[
- ['feedback','Two feedback paths','How an observation travels','Repairing a faulty task lets a reviewer run that task again. A new batch draws on two different resources. The difficulty pool records decisions worth testing. The software pool provides actions the agent can perform.'],
- ['pattern','Extract a decision','From a draft to a decision','In the invoice example, the agent writes an email and leaves it in drafts. Remove the lamps and the price. The same question applies elsewhere. Did the agent prepare an action or actually carry it out?'],
- ['history','Three accounting tasks','One check in three tasks','Equipment transfers, bank reconciliation and opening balances all require checking that a calculated amount reached the ledger. These three accounting tasks share the same check.'],
- ['snapshot','Compare planning views','What changed in the records?','For the same occupation and model, a later planning view shows three observations of the posting check. The earlier one had none. New authors see the pattern and the counts. The original solutions stay private.'],
- ['gap','A missing tool','Can the agent actually send it?','A task can only require an email if sending is possible. When a tool is missing, the team groups similar requests, implements the operation and tests it before making it available to future authors.'],
- ['audit','Forty tasks','An entire batch without email','All 40 tasks in one early batch gave agents file access. None included email or team chat. That restricted the kinds of handoffs the tasks could ask for.'],
+ ['feedback','Two feedback paths','How an observation travels','A diagnosis either repairs a faulty task inside the batch or records a genuine difficulty in the pools. The difficulty pool answers what to test next; the software pool answers what the agent must be able to do.'],
+ ['pattern','Extract a decision','From a draft to a decision','The agent writes an email and leaves it in drafts. Remove the lamps and the price, and the same question appears in another occupation: did the agent prepare an action or actually carry it out?'],
+ ['history','Three accounting tasks','One check in three tasks','Equipment transfers, bank reconciliation and opening balances all require checking that a calculated amount reached the ledger. One mechanism, three occupational settings.'],
+ ['snapshot','Compare planning views','What changed in the records?','For the same occupation and model, a later planning view shows three observations of the posting check; the earlier one had none. New authors see the mechanism and its counts — the original solutions stay private.'],
+ ['gap','A missing tool','Can the agent actually send it?','A task can only require an email if sending is possible. When a tool is missing, the request enters the maintenance queue, is grouped with similar needs, implemented and tested before future authors can use it.'],
+ ['audit','Forty tasks','An entire batch without email','All 40 tasks in one early batch gave agents file access. None included email or team chat — and across all 161 v1 tasks, mail was mounted just 15 times (9.3%).'],
  ['tools','The v2 tool menu','What the planner can choose','For the same 40 occupations, the newer planner offers email and chat by default alongside specialized software. Usage can only be measured once an agent acts in a built workplace.'],
- ['outcome','Split the invoice','What if only part of the order arrives?','In this example, the warehouse confirms receipt of 24 lamps. The agent should pay $1,440, hold the remaining $960 and send a request for proof. Holding the entire order would now fail the task.'],
- ['across','Across professions','What changed for the next person?','A dispatcher can reroute a shipment. A support agent can hand off a ticket. A scheduler can publish the roster. Each action leaves a change that another person can see.']
+ ['outcome','Split the invoice','What if only part of the order arrives?','The warehouse confirms receipt of 24 lamps. The agent should pay $1,440, hold the remaining $960 and request proof — holding the entire order now fails the task.'],
+ ['across','Across professions','What changed for the next person?','A dispatcher can reroute a shipment. A support agent can hand off a ticket. A scheduler can publish the roster. Each action leaves a checkpoint the next task can build on.']
 ]
-const stageChapters=['Plan and review','Test feasibility','Build a workplace','Review and freeze','Run a blind trial','Trace the outcome'].map(chapterIndex)
 function chapterIndex(name){
  const value=filmChapters.findIndex(row=>row[1]===name)
  if(value<0)throw Error('Unknown film chapter '+name)
@@ -1460,86 +2867,353 @@ function selectBranch(k){
 select(branchTabs,selectBranch)
 selectBranch(0)
 
-let stage=0,cycle
-function drawStage(n){
- stage=(n+steps.length)%steps.length
- highlight(steps,stage)
- const [ts,title]=filmChapters[stageChapters[stage]]
- $('#stage-film small').textContent=fmt(Math.round(ts))
- id('stage-film').setAttribute('aria-label','Watch stage '+(stage+1)+' · '+title)
- id('stage-info').innerHTML='<div class="label">Stage 0'+(stage+1)+' / 06</div><h3>'+stages[stage][0]+'</h3><p>'+stages[stage][1]+'</p>'
+// ---------------------------------------------------------------- chart helpers
+const NS='http://www.w3.org/2000/svg'
+function svgNode(tag,attrs={},text){
+ const node=document.createElementNS(NS,tag)
+ for(const key in attrs)if(attrs[key]!=null)node.setAttribute(key,attrs[key])
+ if(text!=null)node.textContent=text
+ return node
 }
-function halt(){
- clearInterval(cycle)
- cycle=null
- id('autoplay').innerHTML=icon('play')+' Cycle stages'
- $('.stages').classList.remove('on')
+function add(parent,tag,attrs={},text){
+ const node=svgNode(tag,attrs,text)
+ parent.appendChild(node)
+ return node
 }
-select(steps,n=>{halt();drawStage(n)})
-id('back').onclick=()=>{halt();drawStage(stage-1)}
-id('next').onclick=()=>{halt();drawStage(stage+1)}
-id('autoplay').onclick=()=>{
- if(cycle){halt();return}
- $('.stages').classList.add('on')
- id('autoplay').innerHTML=icon('pause')+' Pause'
- drawStage(stage+1)
- cycle=setInterval(()=>drawStage(stage+1),5300)
+function svgText(parent,x,y,text,cls,anchor='start'){
+ return add(parent,'text',{x,y,class:cls,'text-anchor':anchor},text)
 }
-drawStage(0)
+function fmtPct(v,digits=1){return v.toFixed(digits)+'%'}
+function minus(v,digits=2){return (v<0?'−':'+')+Math.abs(v).toFixed(digits)}
 
-// Reported paired outcomes. Use the deltas from the tables, prior to display rounding.
-const outcomes=[
- ['JobBench','Easy · paired ITT',60.51,67.88,7.38,62,'On the primary paired split, timeouts fell from 12 to 7. The score gain had a 95% confidence interval of +1.66 to +13.84 pp.'],
- ['AppWorld','Normal · scenario completion',83.93,87.50,3.57,168,'This measure counts complete scenarios on the normal test split. It is distinct from the level 2 challenge result below.'],
- ['BFCL v4','Missing inputs · restraint',44.50,47.75,3.25,400,'The model more often held back when a function or a required argument was missing. It passed 191 cases, up from 178.'],
- ['τ²-bench','Policy · all domains',78.78,81.65,2.88,278,'The model passed 227 cases, up from 219. Scores rose in airline, retail and telecom.'],
- ['Claw-Eval','Chinese · pure completion',84.61,86.09,1.48,52,'Chinese completion rose after training on English-only tasks. The complete bilingual evaluation covered 115 tasks.'],
- ['AutomationBench','Public · strict pass',40.27,37.75,-2.52,596,'This is the paired subset of Public 600. Strict pass requires meeting the task goals and preserving protected records.'],
- ['BFCL v4','Multi-turn execution',67.00,61.25,-5.75,400,'Across the base and long-context subsets, successful executions fell from 268 to 245. The paired test gave p = 0.0044.'],
- ['AppWorld','Challenge · level 2',88.67,80.67,-8.00,150,'The model completed 121 of 150 tasks, down from 133. Failures included multi-recipient orders and email operations. The paired test gave p = 0.0169.']
+// ---------------------------------------------------------------- orthogonal scissors
+const SCISSORS=[
+ {name:'JobBench',sub:'easy · paired ITT · n=62 · p=0.0205',delta:7.38,base:60.51,tuned:67.88,p:'0.0205',note:'Paired ITT on the easy split: 60.51% → 67.88% (t = +2.38, permutation p = 0.0177, 95% CI [+1.66, +13.84]). Timeouts fell from 12 to 7; the full 63-task split rose 59.55% → 67.72%.'},
+ {name:'AutomationBench',sub:'HR · strict Pass@1 · n=100',delta:6.00,base:40.00,tuned:46.00,p:'—',note:'Strict Pass@1 on 100 paired HR tasks: 40 → 46. HR is one of four domains that improve; marketing (−7), operations (−7) and finance (−8) fall.'},
+ {name:'BFCL v4',sub:'missing-input restraint · n=400',delta:3.25,base:44.50,tuned:47.75,p:'0.2459',note:'Uncertainty / restraint subtotal: 178 → 191 passes (+3.25 pp). multi_turn_miss_func +3.00 pp and multi_turn_miss_param +3.50 pp both improve.'},
+ {name:'τ²-bench',sub:'all domains · n=278',delta:2.88,base:78.78,tuned:81.65,p:'0.2559',note:'All three domains improve simultaneously: airline +2.00, retail +2.63, telecom +3.51 (219 → 227 tasks). Deterministic metrics rise 80.58% → 83.45% (+2.87 pp).'},
+ {name:'Claw-Eval',sub:'Chinese pure completion · n=52',delta:1.48,base:84.61,tuned:86.09,p:'0.76',note:'English-only training data raises Chinese Pure Completion from 84.61% to 86.09% (+1.48 pp). The safety gate is unchanged at 111/115 across the full bilingual split.'},
+ {name:'AutomationBench',sub:'public strict pass · n=596',delta:-2.52,base:40.27,tuned:37.75,p:'—',note:'Strict Pass@1 on the paired public split: 240 → 225 tasks (40.27% → 37.75%). The decomposition below shows the off-policy CoT arm is the only one that loses both positive and negative restraint.'},
+ {name:'BFCL v4',sub:'multi-turn execution · n=400 · p=0.0044',delta:-5.75,base:67.00,tuned:61.25,p:'0.0044',note:'Deterministic execution subtotal: 268 → 245 passes (−5.75 pp, exact McNemar p = 0.0044). multi_turn_base −6.00 pp (p = 0.0357), long context −5.50 pp.'},
+ {name:'AutomationBench',sub:'operations · strict Pass@1 · n=100',delta:-7.00,base:52.00,tuned:45.00,p:'—',note:'Strict Pass@1 on 100 paired operations tasks: 52 → 45 (−7). Finance falls 45 → 37 and marketing 40 → 33; support is flat at 29.'},
+ {name:'AutomationBench',sub:'finance · strict Pass@1 · n=100',delta:-8.00,base:45.00,tuned:37.00,p:'—',note:'Strict Pass@1 on 100 paired finance tasks: 45 → 37 (−8). This is the domain where off-policy reasoning compression concentrates (−2,268 chars per task).'},
+ {name:'AppWorld',sub:'challenge L2 · n=150 · p=0.0169',delta:-8.00,base:88.67,tuned:80.67,p:'0.0169',note:'Challenge level 2: 133 → 121 tasks (−8.00 pp, exact McNemar p = 0.0169), concentrated on multi-recipient Amazon ordering, Gmail forwarding and cross-app notes. L1 +6.94 pp and the hardest L3 tier +2.05 pp both improve.'}
 ]
-const views=$$('.plot .segment button')
-let picked=0
-const details=id('reading')
-function displayChart(scores){
- $('.legend').after(details)
- highlight(views,scores)
- const chart=id('chart')
- chart.classList.toggle('scores',!!scores)
- chart.innerHTML=outcomes.map(([name,part,base,tuned,d],i)=>{
-  const positive=d>0
-  const bars=scores?'<i style="width:'+base+'%"></i><i style="width:'+tuned+'%"></i>':'<i style="'+(positive?'left':'right')+':50%;width:'+Math.abs(d)*5.75+'%"></i>'
-  const value=scores?base.toFixed(2)+' → '+tuned.toFixed(2):(positive?'+':'−')+Math.abs(d).toFixed(2)+' pp'
-  const color=positive?'increase':'decrease'
-  return '<button class="xrow"><span class="name">'+name+'<small>'+part+'</small></span><span class="bar '+color+'" aria-hidden="true">'+bars+'</span><span class="number '+color+'">'+value+'</span></button>'
- }).join('')
- $('.legend').innerHTML=scores?'<i>Base (%)</i><i style="color:var(--brand)">EvoWork v1 (%)</i>':'<i class="decrease">Decrease (pp)</i><i class="increase">Increase (pp)</i>'
- const rows=$$('.xrow')
- function explain(n,inline=true){
-   picked=n
-   highlight(rows,n)
-   const [name,part,base,tuned,delta,count,notes]=outcomes[n]
-   details.innerHTML='<strong>'+name+' · '+count+' paired tasks</strong> '+notes
-   if(inline){
-    const clicked=rows[n], oldY=clicked.getBoundingClientRect().top
-    clicked.after(details)
-    const change=clicked.getBoundingClientRect().top-oldY
-    if(change)scrollBy({top:change,behavior:'instant'})
-    details.scrollIntoView({block:'nearest',behavior:reduced.matches?'instant':'smooth'})
-   }
+const scissorsViews=$$('#results .plot .segment button')
+let scissorsView=0,scissorsPick=0
+function drawScissors(view=scissorsView){
+ scissorsView=view
+ highlight(scissorsViews,view)
+ const box=id('scissors')
+ box.replaceChildren()
+ id('scissors-legend').innerHTML=view===2?'':view===1
+  ?'<i style="color:var(--low)">Base (%)</i><i style="color:var(--brand)">EvoWork v1 (%)</i>'
+  :'<i class="decrease">Decrease (pp)</i><i class="increase">Increase (pp)</i>'
+ if(view===2){box.appendChild(tableScissors());return}
+ const width=1000,top=44,step=40,labelW=306
+ const height=top+SCISSORS.length*step+26
+ const svg=svgNode('svg',{viewBox:'0 0 '+width+' '+height,role:'group','aria-label':'Paired transfer of EvoWork v1 Thinking-SFT across six public benchmarks'})
+ const font=add(svg,'g')
+ if(view===0){
+  const center=650,unit=25
+  ;[-10,-5,0,5,10].forEach(v=>{
+   const x=center+v*unit
+   add(font,'line',{x1:x,y1:26,x2:x,y2:height-20,class:v===0?'axis':'grid'})
+   svgText(font,x,18,(v>0?'+':'')+v,'tick','middle')
+  })
+  svgText(font,center-10,height-4,'percentage points vs. Base','tick','end')
+  SCISSORS.forEach((row,i)=>{
+   const y=top+i*step,positive=row.delta>=0
+   const g=add(svg,'g',{class:'srow'+(i===scissorsPick?' on':''),tabindex:'0',role:'button','aria-label':row.name+', '+row.sub+', '+minus(row.delta)+' points'})
+   add(g,'rect',{x:0,y:y-19,width:width,height:step-4,rx:5,class:'hit'})
+   svgText(g,4,y-2,row.name,'lbl')
+   svgText(g,4,y+13,row.sub,'sub')
+   const x0=positive?center:center+row.delta*unit
+   add(g,'rect',{x:x0,y:y-8,width:Math.abs(row.delta)*unit,height:16,rx:3,class:positive?'bar-pos':'bar-neg'})
+   svgText(g,946,y+4.5,minus(row.delta)+' pp','val '+(positive?'pos':'neg'),'end')
+   g.addEventListener('click',()=>pickScissors(i))
+   g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickScissors(i)}})
+  })
+ }else{
+  const left=350,right=900
+  ;[0,25,50,75,100].forEach(v=>{
+   const x=left+(right-left)*v/100
+   add(font,'line',{x1:x,y1:26,x2:x,y2:height-20,class:v===0?'axis':'grid'})
+   svgText(font,x,18,v+'%','tick','middle')
+  })
+  SCISSORS.forEach((row,i)=>{
+   const y=top+i*step,positive=row.delta>=0
+   const g=add(svg,'g',{class:'srow'+(i===scissorsPick?' on':''),tabindex:'0',role:'button','aria-label':row.name+', '+row.sub+', base '+row.base+' percent, EvoWork '+row.tuned+' percent'})
+   add(g,'rect',{x:0,y:y-19,width:width,height:step-4,rx:5,class:'hit'})
+   svgText(g,4,y-2,row.name,'lbl')
+   svgText(g,4,y+13,row.sub,'sub')
+   add(g,'rect',{x:left,y:y-12,width:(right-left)*row.base/100,height:8,rx:3,class:'bar-base'})
+   add(g,'rect',{x:left,y:y+2,width:(right-left)*row.tuned/100,height:8,rx:3,class:positive?'bar-pos':'bar-neg'})
+   svgText(g,908,y+4.5,row.base.toFixed(1)+' → '+row.tuned.toFixed(1),'val','start')
+   g.addEventListener('click',()=>pickScissors(i))
+   g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickScissors(i)}})
+  })
  }
- select(rows,explain)
- explain(picked,false)
+ box.appendChild(svg)
+ readScissors(scissorsPick)
 }
-select(views,displayChart)
-displayChart(0)
+function pickScissors(i){scissorsPick=i;drawScissors()}
+function readScissors(i){
+ const row=SCISSORS[i]
+ id('reading').innerHTML='<strong>'+row.name+' · '+row.sub+'</strong> '+row.note
+}
+function tableScissors(){
+ const wrap=document.createElement('div')
+ wrap.className='tablewrap'
+ const table=document.createElement('table')
+ table.className='datatable'
+ table.innerHTML='<caption>Paired Qwen3.8-27B evaluation, Base vs. EvoWork v1 Thinking-SFT (run-04). Sources: main transfer and scissors-decomposition tables.</caption><thead><tr><th>Benchmark / split</th><th>n</th><th>Base</th><th>EvoWork</th><th>Δ (pp)</th><th>p</th></tr></thead><tbody>'+
+  SCISSORS.map(row=>'<tr><td class="b">'+row.name+'<small>'+row.sub+'</small></td><td>'+row.sub.split('n=')[1].split(' ')[0]+'</td><td>'+row.base.toFixed(2)+'%</td><td>'+row.tuned.toFixed(2)+'%</td><td class="'+(row.delta>=0?'pos':'neg')+'">'+minus(row.delta)+'</td><td>'+row.p+'</td></tr>').join('')+
+  '</tbody>'
+ table.querySelector('caption').insertAdjacentHTML('afterend','')
+ wrap.appendChild(table)
+ const note=document.createElement('p')
+ note.className='note'
+ note.textContent='Changes are computed from unrounded scores. JobBench reports paired ITT; AutomationBench reports paired strict Pass@1; BFCL and AppWorld use exact McNemar tests where shown.'
+ wrap.appendChild(note)
+ return wrap
+}
+select(scissorsViews,drawScissors)
+drawScissors(0)
+
+// ---------------------------------------------------------------- four-way ablation
+const ABLATION=[
+ {name:'Base',sub:'xhigh reference',allpos:307,neg:67,strict:240,pct:40.27,cot:'reference'},
+ {name:'run-02',sub:'5e-5 · no thinking',allpos:317,neg:84,strict:233,pct:39.09,cot:'+18.9 chars/turn'},
+ {name:'run-03',sub:'1e-5 · mask finish',allpos:315,neg:81,strict:234,pct:39.26,cot:'+58.9 chars/turn'},
+ {name:'run-04',sub:'1e-5 · off-policy qwen4-max CoT',allpos:305,neg:80,strict:225,pct:37.75,cot:'−108.1 chars/turn · p=0.0013',bad:true}
+]
+function drawAblation(){
+ const width=1000,top=44,step=58,left=250,right=700,max=340
+ const height=top+ABLATION.length*step+30
+ const svg=svgNode('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':'AutomationBench four-way ablation: strict pass equals all-positive pass minus only-negative failure'})
+ ;[0,100,200,300].forEach(v=>{
+  const x=left+(right-left)*v/max
+  add(svg,'line',{x1:x,y1:26,x2:x,y2:height-26,class:v===0?'axis':'grid'})
+  svgText(svg,x,18,v,'tick','middle')
+ })
+ ABLATION.forEach((row,i)=>{
+  const y=top+i*step
+  const g=add(svg,'g',{class:'srow'})
+  svgText(g,4,y-3,row.name,'lbl')
+  svgText(g,4,y+12,row.sub,'sub')
+  const scale=v=>(right-left)*v/max
+  add(g,'rect',{x:left,y:y+7,width:scale(row.allpos),height:22,rx:3,class:'bar-total'})
+  add(g,'rect',{x:left,y:y+7,width:scale(row.strict),height:22,rx:3,class:'bar-pos'})
+  add(g,'rect',{x:left+scale(row.strict),y:y+7,width:scale(row.neg),height:22,class:'bar-only'})
+  svgText(g,712,y+23,row.strict+' / 596 · '+row.pct.toFixed(2)+'%','val','start')
+  svgText(g,712,y+7,row.cot,row.bad?'val neg':'sub','start')
+ })
+ id('ablation-chart').replaceChildren(svg)
+ id('ablation-legend').innerHTML='<i class="passc">Strict pass</i><i class="onlyc">ONLY-Neg fail</i>'
+ id('ablation-reading').innerHTML='<strong>Strict Pass = All-Pos Pass − ONLY-Neg Fail.</strong> The off-policy <code>qwen4-max</code> arm (run-04) is the only arm that compresses per-turn reasoning (−108.1 characters, p = 0.0013) and the only one that loses both positive assertions and negative restraint. The non-thinking and masked arms preserve strict pass while trading restraint for different failures.'
+}
+drawAblation()
+
+// ---------------------------------------------------------------- difficulty-pool growth
+const poolH1=empirical.cpu01.old_snapshot_curve,poolH2=empirical.z10.z10_snapshot_curve
+const poolRev=77
+function drawPool(){
+ const width=1000,height=430,x0=72,x1=974
+ const r0=5,r1=poolRev
+ const X=rev=>x0+(x1-x0)*(rev-r0)/(r1-r0)
+ const panels=[
+  {key:'patterns',label:'Verified mechanisms',top:34,bottom:186,max:50,ticks:[0,10,20,30,40,50]},
+  {key:'obs',label:'Diagnosed observations',top:238,bottom:390,max:360,ticks:[0,100,200,300]}
+ ]
+ const svg=svgNode('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':'Difficulty-pool growth on two production hosts'})
+ panels.forEach(p=>{
+  const Y=v=>p.bottom-(p.bottom-p.top)*v/p.max
+  p.ticks.forEach(v=>{
+   add(svg,'line',{x1:x0,y1:Y(v),x2:x1,y2:Y(v),class:v===0?'axis':'grid'})
+   svgText(svg,x0-10,Y(v)+3.5,v,'tick','end')
+  })
+  svgText(svg,x0,p.top-12,p.label,'lbl')
+  const curve=(data,cls)=>{
+   add(svg,'path',{d:data.map((d,i)=>(i?'L':'M')+X(d.rev).toFixed(1)+' '+Y(d[p.key]).toFixed(1)).join(' '),class:cls})
+   data.forEach(d=>add(svg,'circle',{cx:X(d.rev),cy:Y(d[p.key]),r:1.7,class:cls+' dot'}))
+  }
+  curve(poolH1,'h1')
+  curve(poolH2,'h2')
+  add(svg,'line',{x1:X(35),y1:p.top,x2:X(35),y2:p.bottom,class:'seed'})
+  svgText(svg,X(35)+6,p.top+13,'seed rev 35','tick')
+ })
+ ;[5,20,35,50,65,77].forEach(rev=>svgText(svg,X(rev),418,'rev '+rev,'tick','middle'))
+ const seed1=poolH1.find(d=>d.rev===35),end1=poolH1.at(-1),end2=poolH2.at(-1)
+ svgText(svg,X(35),205,'29 mechanisms · 150 observations','sub','middle')
+ svgText(svg,X(77)-4,53,'rev 77 · 48 / 339','val pos','end')
+ svgText(svg,X(66)-4,74,'rev 66 · 45 / 293','val h2c','end')
+ svgText(svg,X(66)-4,257,'rev 66 · 45 / 293','val h2c','end')
+ id('pool-chart').replaceChildren(svg)
+ id('pool-legend').innerHTML='<i class="h1c">Host 1 · 73 snapshots</i><i class="h2c">Host 2 · 62 snapshots</i><i class="seedc">seed baseline</i>'
+ wirePoolTip(svg)
+}
+function nearest(data,rev){
+ let best=data[0],diff=1e9
+ for(const d of data){const v=Math.abs(d.rev-rev);if(v<diff){diff=v;best=d}}
+ return best
+}
+function wirePoolTip(svg){
+ const panel=id('pool-panel'),tip=id('pool-tip')
+ svg.addEventListener('pointermove',e=>{
+  const box=svg.getBoundingClientRect(),scale=1000/box.width
+  const x=(e.clientX-box.left)*scale
+  const rev=Math.round(5+(x-72)/(974-72)*(77-5))
+  if(rev<5||rev>77){tip.hidden=true;return}
+  const a=nearest(poolH1,rev),b=nearest(poolH2,rev)
+  if(Math.abs(a.rev-rev)>4&&Math.abs(b.rev-rev)>4){tip.hidden=true;return}
+  const lines=['rev '+rev]
+  if(Math.abs(a.rev-rev)<=4)lines.push('Host 1 · '+a.patterns+' mechanisms · '+a.obs+' obs')
+  if(Math.abs(b.rev-rev)<=4)lines.push('Host 2 · '+b.patterns+' mechanisms · '+b.obs+' obs')
+  tip.innerHTML=lines.join('<br>')
+  const rect=panel.getBoundingClientRect()
+  tip.style.left=(e.clientX-rect.left)+'px'
+  tip.style.top=(e.clientY-rect.top)+'px'
+  tip.hidden=false
+ })
+ svg.addEventListener('pointerleave',()=>{tip.hidden=true})
+}
+drawPool()
+
+// ---------------------------------------------------------------- progressive hardening
+const WAVES=[
+ {name:'wave1a2',sub:'seed · n = 35',mean:94.5,pass:82.9},
+ {name:'hp2a',sub:'Batch-2 · n = 11',mean:86.6,pass:63.6},
+ {name:'ds22a',sub:'Batch-2 · n = 24',mean:82.3,pass:null},
+ {name:'v25h200',sub:'evolved + ecosystem · n = 7',mean:79.8,pass:57.1},
+ {name:'GPT-6.2-sol v27',sub:'evolved · n = 13',mean:85.4,pass:46.2},
+ {name:'z10f subset',sub:'evolved · n = 7',mean:80.2,pass:42.9}
+]
+function drawHardening(){
+ const width=1000,height=318,top=46,step=44,x0=286,x1=930
+ const X=v=>x0+(x1-x0)*v/100
+ const svg=svgNode('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':'Progressive hardening of the difficulty pool under one fixed blind solver'})
+ ;[0,20,40,60,80,100].forEach(v=>{
+  const x=X(v)
+  add(svg,'line',{x1:x,y1:30,x2:x,y2:height-24,class:v===0?'axis':'grid'})
+  svgText(svg,x,20,v+'%','tick','middle')
+ })
+ WAVES.forEach((row,i)=>{
+  const y=top+i*step
+  const g=add(svg,'g',{})
+  svgText(g,4,y-2,row.name,'lbl')
+  svgText(g,4,y+13,row.sub,'sub')
+  if(row.pass!=null)add(g,'line',{x1:X(row.pass),y1:y,x2:X(row.mean),y2:y,class:'wire'})
+  add(g,'circle',{cx:X(row.mean),cy:y,r:5.5,class:'mean'})
+  if(row.pass!=null)add(g,'rect',{x:X(row.pass)-5,y:y-5,width:10,height:10,rx:1,transform:'rotate(45 '+X(row.pass)+' '+y+')',class:'pass'})
+  svgText(g,X(row.mean),y+16,'mean '+row.mean.toFixed(1),'sub','middle')
+  svgText(g,row.pass==null?X(row.mean)+0:X(row.pass),y-11,row.pass==null?'Pass@1 —':'pass '+row.pass.toFixed(1),row.pass==null?'sub':'sub passc',row.pass==null?'middle':'middle')
+ })
+ id('hardening-chart').replaceChildren(svg)
+ id('hardening-legend').innerHTML='<i class="meanc">Mean score</i><i class="passc">Strict Pass@1</i>'
+ drawGptStrip()
+}
+function drawGptStrip(){
+ const scores=Object.values(empirical.z10.z10_gpt_scores).sort((a,b)=>a-b)
+ const width=1000,height=74,x0=286,x1=930
+ const svg=svgNode('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':'GPT-6.2-sol v27 per-task strict scores across 13 tasks'})
+ const atOne=scores.filter(s=>s>=0.999).length
+ svgText(svg,4,24,'GPT-6.2-sol v27 · per-task strict score','lbl')
+ svgText(svg,4,41,scores.length+' frozen tasks · '+atOne+' at 1.0 · Pass@1 '+(100*atOne/scores.length).toFixed(1)+'% · min '+scores[0].toFixed(3),'sub')
+ add(svg,'line',{x1:x0,y1:44,x2:x1,y2:44,class:'axis'})
+ ;[0,25,50,75,100].forEach(v=>{
+  const x=x0+(x1-x0)*v/100
+  add(svg,'line',{x1:x,y1:39,x2:x,y2:49,class:'grid'})
+  svgText(svg,x,64,v+'%','tick','middle')
+ })
+ scores.forEach((s,i)=>{
+  const x=x0+(x1-x0)*s
+  const y=26+(i%3)*6
+  add(svg,'circle',{cx:x,cy:y,r:4,class:s>=0.999?'pass dot':'mean dot'})
+  add(svg,'title',{},'Task score '+s.toFixed(3))
+ })
+ id('gpt-strip').replaceChildren(svg)
+}
+drawHardening()
+
+// ---------------------------------------------------------------- ecosystem unlocks
+function drawEco(){
+ const width=1000,height=272,base=214,maxh=142
+ const svg=svgNode('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':'Software-ecosystem adoption and partial-approval unlocks'})
+ const groups=[
+  {title:'Cross-occupation plans adopted',x:40,bars:[{v:0,label:'0/41',when:'before'},{v:100,label:'15/15',when:'z10e'},{v:92.3,label:'12/13',when:'z10f'}]},
+  {title:'SOPs adopted from those plans',x:380,bars:[{v:65.0,label:'39/60',when:'z10e'},{v:64.7,label:'22/34',when:'z10f'}]},
+  {title:'Round-1 plan review passed',x:720,bars:[{v:33.3,label:'5/15',when:'before'},{v:100,label:'13/13',when:'after'}]}
+ ]
+ add(svg,'line',{x1:20,y1:base,x2:980,y2:base,class:'axis'})
+ groups.forEach(group=>{
+  svgText(svg,group.x,24,group.title,'lbl')
+  group.bars.forEach((bar,i)=>{
+   const w=44,x=group.x+18+i*72,h=bar.v/100*maxh,y=base-h
+   add(svg,'rect',{x,y,width:w,height:Math.max(h,1),rx:3,class:bar.when==='before'?'bar-base':bar.when==='after'?'bar-pos':'bar-mid'})
+   svgText(svg,x+w/2,y-9,fmtPct(bar.v,bar.v%1?1:0),'val','middle')
+   svgText(svg,x+w/2,base+17,bar.label,'sub','middle')
+   svgText(svg,x+w/2,base+31,bar.when,'tick','middle')
+  })
+ })
+ id('eco-chart').replaceChildren(svg)
+}
+drawEco()
+
+// ---------------------------------------------------------------- wilson intervals
+function wilson(k,n){
+ if(!n)return null
+ const p=k/n,z=1.96,z2=z*z
+ const center=(p+z2/(2*n))/(1+z2/n)
+ const half=z/(1+z2/n)*Math.sqrt(p*(1-p)/n+z2/(4*n*n))
+ return [Math.max(0,center-half),Math.min(1,center+half)]
+}
+const MECHANISMS=['premature_task_handoff','source_fact_to_exception_disposition','authority_split','multi_effect_workflow','distributed_evidence','derived_surface_staleness','boundary_sensitive_filtering']
+function drawWilson(){
+ const width=1000,height=392,top=44,step=44,x0=400,x1=944
+ const X=v=>x0+(x1-x0)*v/100
+ const svg=svgNode('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':'Blind failure rates of seven mechanisms with Wilson 95% intervals'})
+ ;[0,25,50,75,100].forEach(v=>{
+  const x=X(v)
+  add(svg,'line',{x1:x,y1:28,x2:x,y2:height-24,class:v===0?'axis':'grid'})
+  svgText(svg,x,18,v+'%','tick','middle')
+ })
+ const h1=empirical.cpu01.old_mechanism_rates,h2=empirical.z10.z10_mechanism_rates
+ MECHANISMS.forEach((name,i)=>{
+  const y=top+i*step
+  svgText(svg,4,y+1,name,'mech')
+  const a=h1.find(r=>r.pattern_id===name),b=h2.find(r=>r.pattern_id===name)
+  const detail=(r,tag)=>{
+   if(!r||!r.total){svgText(svg,300,y+(tag==='Host 1'?-1:14),tag+' · no diagnosed failures','tick');return}
+   const rate=100*r.fails/r.total,ci=wilson(r.fails,r.total).map(v=>100*v)
+   const cls=tag==='Host 1'?'h1c':'h2c',dy=tag==='Host 1'?-6:6
+   const g=add(svg,'g',{class:'ci-row'})
+   add(g,'title',{},tag+' · '+r.fails+'/'+r.total+' ('+rate.toFixed(1)+'%) · Wilson 95% CI '+ci[0].toFixed(1)+'–'+ci[1].toFixed(1)+'%')
+   add(g,'line',{x1:X(ci[0]),y1:y+dy,x2:X(ci[1]),y2:y+dy,class:'ci '+cls})
+   add(g,'circle',{cx:X(rate),cy:y+dy,r:4.5,class:'ci-dot '+cls})
+   svgText(g,300,y+(tag==='Host 1'?-1:14),tag+' · '+r.fails+'/'+r.total+' · '+rate.toFixed(1)+'%','sub')
+  }
+  detail(a,'Host 1')
+  detail(b,'Host 2')
+ })
+ id('wilson-chart').replaceChildren(svg)
+ id('wilson-legend').innerHTML='<i class="h1c">Host 1 · 48 mechanisms</i><i class="h2c">Host 2 · 45 mechanisms</i>'
+}
+drawWilson()
+
+// ---------------------------------------------------------------- v1 audit
 $('.dotmap').innerHTML='<i></i>'.repeat(161)
 const switches=$$('.casegraph .segment button')
-const groups=[[156,'tasks included a file tool'],[15,'tasks included an email tool'],[1,'task wrote to chat']]
+const groups=[
+ [156,'mounted a file tool (96.9%)'],
+ [146,'wrote files (90.7%)'],
+ [34,'wrote only files (21.1%)'],
+ [15,'mounted mail (9.3%)'],
+ [1,'wrote to chat (0.6%)']]
 function coverage(n){
  highlight(switches,n)
  const [amount,description]=groups[n]
- id('coverage').textContent=amount+' / 161 '+description
+ id('coverage').textContent=amount+' / 161 tasks '+description
  $$('.dotmap i').forEach((dot,k)=>{
   dot.style.transitionDelay=(k%23)*8+'ms'
   dot.classList.toggle('active',k<amount)
@@ -1548,7 +3222,31 @@ function coverage(n){
 coverage(0)
 select(switches,coverage)
 
-// The chapter cue doubles as a link back to the section if the reader has scrolled away.
+// ---------------------------------------------------------------- figure lightbox
+let figIndex=0
+function openFigure(n){
+ figIndex=(n+figures.length)%figures.length
+ const fig=figures[figIndex]
+ id('fig-title').textContent=fig.title
+ id('fig-kicker').textContent=fig.kicker||'Paper figure'
+ id('fig-img').src=fig.src
+ id('fig-img').alt=fig.alt||fig.title
+ id('fig-caption').textContent=fig.caption
+ if(!id('figurebox').open)id('figurebox').showModal()
+}
+id('open-fig1').onclick=()=>openFigure(1)
+id('open-cover').onclick=()=>openFigure(0)
+id('cover-preview').onclick=()=>openFigure(0)
+id('fig-close').onclick=()=>id('figurebox').close()
+id('fig-prev').onclick=()=>openFigure(figIndex-1)
+id('fig-next').onclick=()=>openFigure(figIndex+1)
+id('figurebox').addEventListener('keydown',e=>{
+ if(e.key==='ArrowRight')openFigure(figIndex+1)
+ if(e.key==='ArrowLeft')openFigure(figIndex-1)
+})
+figures.forEach(fig=>{const img=new Image();img.src=fig.src})
+
+// ---------------------------------------------------------------- audio tour
 const media=id('audio'), player=$('.player'),seek=$('.player input'), cues=tourData.chapters
 let active=-1
 function fmt(seconds){return Math.floor(seconds/60)+':'+String(Math.floor(seconds)%60).padStart(2,'0')}
@@ -1563,7 +3261,7 @@ function syncTour(){
   active=index
   const cue=cues[active]
   if(cue.id==='workplaces'&&currentTask!==0)showTask(0)
-  if(cue.id==='results')displayChart(0)
+  if(cue.id==='results')drawScissors(0)
   if(cue.id==='evolution')coverage(0)
   id('jump').textContent=cue.title
   id('caption').textContent=cue.text
@@ -1572,6 +3270,7 @@ function syncTour(){
  seek.value=media.currentTime/tourData.duration*1000
  id('timer').textContent=fmt(media.currentTime)+' / '+fmt(Math.round(tourData.duration))
 }
+function halt(){const skip=id('skip');if(id('film').open&&skip)skip.click()}
 function closeTour(){
  player.hidden=true
  media.pause()
@@ -1599,7 +3298,6 @@ media.onplay=()=>{id('listen').innerHTML=icon('pause');id('listen').setAttribute
 seek.oninput=()=>{media.currentTime=seek.value*tourData.duration/1000;syncTour()}
 media.ontimeupdate=syncTour
 media.onended=closeTour
-
 
 // Reveal each section once as it enters view. All content stays readable without motion.
 if(!reduced.matches && 'IntersectionObserver' in window){
@@ -2270,7 +3968,8 @@ const ranges=[
 ]
 const mapToggle=id('go-map'),guide=$('.cinema-head>span')
 const mapText=guide.textContent
-pausedMap.style.setProperty('--sprites',$('.atlas').style.getPropertyValue('--sprites'))
+const atlas=$('.atlas')
+if(atlas)pausedMap.style.setProperty('--sprites',atlas.style.getPropertyValue('--sprites'))
 function syncMap(){
  const wasHidden=pausedMap.hidden
  pausedMap.hidden=!(cinema.open&&video.paused&&video.readyState>=2&&!video.seeking&&!video.ended&&
@@ -2306,7 +4005,6 @@ function attachMap(container,inside){
     b.setAttribute('aria-controls','cinema')
   }
   b.onclick=()=>{
-   if(i>=1&&i<=6){halt();drawStage(i-1)}
    if(inside)chapterJump(k,true)
    else openCinema(true,k)
   }
@@ -2325,22 +4023,21 @@ mapToggle.onclick=()=>{
 
 // The large offline media blocks follow this script in the document.
 id('walkthrough').disabled=true
-id('stage-film').disabled=true
 document.addEventListener('DOMContentLoaded',()=>{
- attachMap(id('diagram'),false)
+ const diagram=id('diagram')
+ if(diagram)attachMap(diagram,false)
  attachMap(pausedMap,true)
- $('.play-map').onclick=()=>openCinema(true)
+ const playMap=$('.play-map')
+ if(playMap)playMap.onclick=()=>openCinema(true)
  id('walkthrough').disabled=false
  id('walkthrough').onclick=()=>openCinema(true)
- id('stage-film').disabled=false
- id('stage-film').onclick=()=>openCinema(true,stageChapters[stage])
  id('round-film').disabled=false
  id('round-film').onclick=()=>openCinema(true,Number(id('round-film').dataset.chapter))
  if(direct.includes(location.hash))openCinema(false,location.hash.startsWith('#feedback-')?chapterIndex('Two feedback paths'):0)
 },{once:true})
 })()
 
-const shortData={"chapters": [[0, "How EvoWork evolves"], [10, "Find and verify sources"], [24, "Match and test software"], [36, "Connect occupations"], [46, "Design the SOP"], [54, "Independent review"], [60, "Prove the core"], [72, "Build the task"], [86, "Test the grader"], [93, "Review and freeze"], [98, "One blind attempt"], [110, "Diagnose the cause"], [124, "Repair the task"], [130, "Update between batches"], [140, "Discover mechanisms"], [152, "Calibrate difficulty"], [164, "Extend the software"], [176, "Fill evidence gaps"], [188, "Archive the run"], [198, "Design the next task"], [210, "The complete system"]], "cues": [[0.25, 4.42, "怎样让模型学会和各行各业的人协作？", "How can models learn to work with people across professions?"], [4.55, 9.989999999999998, "从岗位出发，八步造出一道题，四条回路改进下一批。", "Start with a job. Eight stages build a task. Four feedback loops shape the next batch."], [10.12, 14.42, "系统先按职业，自动检索行业规范和业务资料。", "The system searches for standards and working documents by occupation."], [14.55, 19.990000000000002, "下载原文，提取正文，核对发布机构和版本，再审查使用许可。", "Download the original, extract the text, verify the publisher and version, then review usage rights."], [20.12, 23.96, "比如，交货和验收可以发生在不同时间。", "In procurement, delivery and acceptance can happen at different times."], [24.09, 29.1, "再根据真实的开源仓库，匹配能模拟岗位操作的软件。", "Match the job to simulations grounded in real open-source repositories."], [29.23, 35.97, "以仓库为例。试着登记收货，录入质检结果，再查库存，验证工具确实可用。", "For a warehouse, test receiving, recording an inspection and reading inventory. Check the resulting state."], [36.1, 41.519999999999996, "跨职业头脑风暴，会把采购、仓储和财务放到同一条流程里。", "Cross-occupation brainstorming connects purchasing, warehousing and finance."], [41.65, 45.97, "按需引入其他领域的应用，缺少的功能先记下来。", "Bring in relevant apps from other fields. Log any missing capabilities."], [46.1, 49.71, "汇集资料、工具和最新的难点分布。", "Combine verified material, working tools and current difficulty profiles."], [49.84, 53.93, "避开历史任务，设计跨应用的标准操作流程。", "Check for overlap with past tasks, then design a new cross-app procedure."], [54.06, 59.98, "独立审校发现，流程把到货当成了验收。补上核验，交回去复审。", "An independent reviewer spots a flaw. The plan treats arrival as acceptance. Add a check and review again."], [60.11, 64.15, "审校通过，先搭一道题最小的可执行骨架。", "After approval, build the smallest executable core."], [64.28, 68.94, "只改验收状态，正确的处理方式会跟着变吗？", "Vary just the acceptance status. Does the correct action change?"], [69.07, 71.95, "两条路都跑通，再展开整道题。", "Prove both paths before expanding the task."], [72.08, 78.17, "让不同应用共享同一笔业务，填好初始记录，写清用户的目标。", "Populate the apps with linked records and state the user’s goal."], [78.3, 85.94, "再编写参考操作轨迹，逐项列出评分细则，交给确定性程序判分。", "Author a reference trace and a rubric. Encode each check in a deterministic grader."], [86.07, 90.03, "重放参考解和合理的替代方案，都应通过。", "Replay the reference solution. A valid alternative should also pass."], [90.16, 93.28, "漏掉关键操作，就该扣分。", "Omit a required action. The grader must catch it."], [93.41, 97.97, "多轮独立审校，逐项修复，最后冻结版本。", "Run independent reviews, repair defects and freeze the version."], [98.1, 103.89, "换一个上下文完全隔离的模型。它只能看到题面和可用工具。", "A solver in a fresh context sees the task and available tools. The solution and checks stay private."], [104.02, 109.97, "只试一次，不重试。完整记录工具调用和模型输出的推理轨迹。", "One attempt, no retries. Log tool calls and the reasoning trace the solver emits."], [110.1, 116.32000000000001, "一旦失败，独立的诊断模型会对照操作记录、最终状态和判分结果。", "An independent model compares the action trace, final state and grade to diagnose a failure."], [116.45, 123.93, "先确认工具能用、判分正确。再只改可疑的那一步，重放验证原因。", "Check tools and grading. Change only the suspected action in a replay to test the cause."], [124.06, 129.97, "题目或判分器有缺陷，就自动退回构建环节。修好后重新审校。", "A faulty task or grader goes back to construction for repair and another review."], [130.1, 135.0, "核实是业务判断出了错，才把证据送进共享难点库。", "Only verified evidence of a business decision error enters the shared difficulty pool."], [135.13, 139.98000000000002, "一批任务结束后，四条回路统一更新下一批资源。", "At the batch boundary, four feedback loops update resources for the next round."], [140.11, 144.88, "第一条，发现难点。到货记录，能证明验收通过了吗？", "First, discover a decision pattern. Does a delivery record prove acceptance?"], [145.01, 151.97, "筛选新机制时，要核实证据能找到，判断有实际后果，换个场景也成立。", "Screen new mechanisms for discoverable evidence, real consequences and transfer across scenarios."], [152.1, 158.15, "第二条，调整难度。三道真实会计题，都要核对算出的金额有没有入账。", "Second, refine difficulty. Three recorded accounting tasks check whether a calculated amount reached the ledger."], [158.28, 163.96, "去重后，这项判断有了三条可用记录，供下一轮设计参考。", "After deduplication, three observations inform future task design."], [164.09, 168.99, "第三条，扩充软件。已有工具的缺陷，交给维护流程。", "Third, extend the software library. Route defects in existing tools to maintenance."], [169.12, 175.97, "跨职业提出的新需求，经过开发、测试，才能进入下一版工具库。", "Build and test capabilities requested across occupations before adding them to a new release."], [176.1, 181.37, "第四条，补齐材料。验收规则有了，部分退货又该怎么办？", "Fourth, fill gaps in the sources. What governs a partial return?"], [181.5, 187.96, "带着缺口定向检索，重新核对出处、适用范围和许可。", "Target the missing rule, then recheck its origin, scope and permitted uses."], [188.09, 192.5, "每道题从检索到诊断，都有完整的运行记录。", "A run record follows each task from retrieval through diagnosis."], [192.63, 197.91, "优质求解轨迹单独归档。新题作者只拿到汇总经验。", "Archive high-quality solutions separately. New authors see aggregated evidence."], [198.04, 203.65, "下一批，就能这样出题。两批货都到了，只有一批通过验收。", "A possible next task has two deliveries. Only one has passed acceptance."], [203.78, 209.99, "财务要分开处理。仓库也得收到核实请求，才能接着做。", "Finance must handle the lots separately and send the warehouse a request it can act on."], [210.12, 215.55, "让上一轮的经验，变成下一轮更贴近真实工作的协作任务。", "Evidence from one batch shapes more realistic collaboration in the next."]], "duration": 216}
+const shortData={"chapters": [[0, "How EvoWork evolves"], [10, "Find and verify sources"], [24, "Match and test software"], [36, "Connect occupations"], [46, "Design the SOP"], [54, "Independent review"], [60, "Prove the core"], [72, "Build the task"], [86, "Test the grader"], [93, "Review and freeze"], [98, "One blind attempt"], [110, "Diagnose the cause"], [124, "Repair the task"], [130, "Update between batches"], [140, "Grow the difficulty pool"], [152, "Harden the pool"], [164, "Open the software ecosystem"], [176, "Close normative gaps"], [188, "Archive trajectories"], [198, "Design the next task"], [210, "The complete system"]], "cues": [[0.25, 4.42, "怎样让模型学会和各行各业的人协作？", "How can models learn to work with people across professions?"], [4.55, 9.989999999999998, "从岗位出发，八步造出一道题，四条回路改进下一批。", "Start with a job. Eight stages build a task. Four feedback loops shape the next batch."], [10.12, 14.42, "系统先按职业，自动检索行业规范和业务资料。", "The system searches for standards and working documents by occupation."], [14.55, 19.990000000000002, "下载原文，提取正文，核对发布机构和版本，再审查使用许可。", "Download the original, extract the text, verify the publisher and version, then review usage rights."], [20.12, 23.96, "比如，交货和验收可以发生在不同时间。", "In procurement, delivery and acceptance can happen at different times."], [24.09, 29.1, "再根据真实的开源仓库，匹配能模拟岗位操作的软件。", "Match the job to simulations grounded in real open-source repositories."], [29.23, 35.97, "以仓库为例。试着登记收货，录入质检结果，再查库存，验证工具确实可用。", "For a warehouse, test receiving, recording an inspection and reading inventory. Check the resulting state."], [36.1, 41.519999999999996, "跨职业头脑风暴，会把采购、仓储和财务放到同一条流程里。", "Cross-occupation brainstorming connects purchasing, warehousing and finance."], [41.65, 45.97, "按需引入其他领域的应用，缺少的功能先记下来。", "Bring in relevant apps from other fields. Log any missing capabilities."], [46.1, 49.71, "汇集资料、工具和最新的难点分布。", "Combine verified material, working tools and current difficulty profiles."], [49.84, 53.93, "避开历史任务，设计跨应用的标准操作流程。", "Check for overlap with past tasks, then design a new cross-app procedure."], [54.06, 59.98, "独立审校发现，流程把到货当成了验收。补上核验，交回去复审。", "An independent reviewer spots a flaw. The plan treats arrival as acceptance. Add a check and review again."], [60.11, 64.15, "审校通过，先搭一道题最小的可执行骨架。", "After approval, build the smallest executable core."], [64.28, 68.94, "只改验收状态，正确的处理方式会跟着变吗？", "Vary just the acceptance status. Does the correct action change?"], [69.07, 71.95, "两条路都跑通，再展开整道题。", "Prove both paths before expanding the task."], [72.08, 78.17, "让不同应用共享同一笔业务，填好初始记录，写清用户的目标。", "Populate the apps with linked records and state the user’s goal."], [78.3, 85.94, "再编写参考操作轨迹，逐项列出评分细则，交给确定性程序判分。", "Author a reference trace and a rubric. Encode each check in a deterministic grader."], [86.07, 90.03, "重放参考解和合理的替代方案，都应通过。", "Replay the reference solution. A valid alternative should also pass."], [90.16, 93.28, "漏掉关键操作，就该扣分。", "Omit a required action. The grader must catch it."], [93.41, 97.97, "多轮独立审校，逐项修复，最后冻结版本。", "Run independent reviews, repair defects and freeze the version."], [98.1, 103.89, "换一个上下文完全隔离的模型。它只能看到题面和可用工具。", "A solver in a fresh context sees the task and available tools. The solution and checks stay private."], [104.02, 109.97, "只试一次，不重试。完整记录工具调用和模型输出的推理轨迹。", "One attempt, no retries. Log tool calls and the reasoning trace the solver emits."], [110.1, 116.32000000000001, "一旦失败，独立的诊断模型会对照操作记录、最终状态和判分结果。", "An independent model compares the action trace, final state and grade to diagnose a failure."], [116.45, 123.93, "先确认工具能用、判分正确。再只改可疑的那一步，重放验证原因。", "Check tools and grading. Change only the suspected action in a replay to test the cause."], [124.06, 129.97, "题目或判分器有缺陷，就自动退回构建环节。修好后重新审校。", "A faulty task or grader goes back to construction for repair and another review."], [130.1, 135.0, "核实是业务判断出了错，才把证据送进共享难点库。", "Only verified evidence of a business decision error enters the shared difficulty pool."], [135.13, 139.98000000000002, "一批任务结束后，四条回路统一更新下一批资源。", "At the batch boundary, four feedback loops update resources for the next round."], [140.11, 144.88, "第一条，发现难点。到货记录，能证明验收通过了吗？", "First, discover a decision pattern. Does a delivery record prove acceptance?"], [145.01, 151.97, "筛选新机制时，要核实证据能找到，判断有实际后果，换个场景也成立。", "Screen new mechanisms for discoverable evidence, real consequences and transfer across scenarios."], [152.1, 156.57, "两个主机，机制从九条长到四十八和四十五条。", "Across two hosts, verified mechanisms grow from 9 to 48 and 45."], [156.7, 163.96, "同一个求解器，平均分 94.5 降到 80.2，严格通过率 42.9%。", "Under one fixed solver, mean score falls from 94.5 to 80.2 and strict Pass@1 to 42.9%."], [164.09, 168.81, "第二条，扩充软件。跨职业计划采纳率 0 到 100%。", "Second, open the software ecosystem. Cross-occupation plan adoption rises from 0 to 100%."], [168.94, 175.97, "部分审批隔离后，首轮审校通过率 33.3% 到 100%，吞吐约三倍。", "After partial-approval isolation, round-1 plan-review yield goes from 33.3% to 100%: about 3.0× throughput."], [176.1, 180.52, "第三条，补材料。13 个缺口在排队，部分退货呢？", "Third, close normative gaps. 13 gaps are queued. What governs a partial return?"], [180.65, 187.96, "定向检索，核对出处、范围和许可；旧题 73.9% 依赖联邦政府规则。", "Target the gap, then recheck origin, scope and permitted use. 73.9% of v1 tasks cite federal .gov rules."], [188.09, 192.77, "第四条，归档轨迹。完整轨迹、推理内容，全部存档。", "Fourth, archive trajectories: full traces and wire-stripped reasoning content are stored."], [192.9, 197.91, "只供下游训练与评测；一百条轨迹迁移呈正交剪刀。", "Stored for downstream SFT, DPO, RFT, GRPO and EvoWork-Bench. 100 trajectories show the Orthogonal Scissors."], [198.04, 203.65, "下一批，就能这样出题。两批货都到了，只有一批通过验收。", "A possible next task has two deliveries. Only one has passed acceptance."], [203.78, 209.99, "财务要分开处理。仓库也得收到核实请求，才能接着做。", "Finance must handle the lots separately and send the warehouse a request it can act on."], [210.12, 215.55, "让上一轮的经验，变成下一轮更贴近真实工作的协作任务。", "Evidence from one batch shapes more realistic collaboration in the next."]], "duration": 216}
 ;(()=>{
 const modal=id('premiere'),video=id('short-video'),play=id('short-play'),sound=id('short-sound')
 const error=id('short-error'),jump=id('short-chapters'),cc=id('short-sub'),line=id('short-captions')
